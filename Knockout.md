@@ -1,4 +1,4 @@
-Put desired .osr files in `replays` folder and run the app with `-knockout` flag
+Put desired .osr files in `replays` folder and run the app with additional `-knockout` flag
 
 `Knockout.Mode` setting options:
 * `0` - Players get knocked out when they lose a combo to a miss or slider break
