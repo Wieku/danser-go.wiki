@@ -1,0 +1,1 @@
+Put desired .osr files in `replays` folder and run the app with `-knockout` flag
