@@ -6,7 +6,7 @@ Available movers:
 * axis
 * aggressive
 * flower
-* momentum
+* momentum ([settings](https://github.com/Wieku/danser-go/wiki/Momentum-Settings))
 
 
 
