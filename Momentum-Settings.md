@@ -6,7 +6,7 @@
 
 **DistanceMultOut:** Multiplier applied on distance used for both control points when the angle is unrestricted.
 
-**DurationTrigger, DurationPow**: When duration between two notes exceeds DurationTrigger, both distance multipliers are multiplied by `DurationPow ^ (duration/DurationTrigger)`. Set DurationTrigger to `-1` to disable this feature.
+**DurationTrigger, DurationMult**: When duration between two notes exceeds DurationTrigger, both distance multipliers are multiplied by `DurationMult * (duration/DurationTrigger)`. Set DurationTrigger to `-1` to disable this feature.
 
 **SkipStackAngles**: Do not use angles of stacked notes in calculation of control point angles
 
