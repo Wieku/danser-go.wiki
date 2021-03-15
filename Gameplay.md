@@ -1,3 +1,79 @@
+```json
+"Gameplay": {
+	"HitErrorMeter": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1,
+		"ShowUnstableRate": true,
+		"UnstableRateScale": 1
+	},
+	"Score": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1,
+		"ProgressBar": "Pie",
+		"ShowGradeAlways": false
+	},
+	"HpBar": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1
+	},
+	"ComboCounter": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1
+	},
+	"PPCounter": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1,
+		"XPosition": 5,
+		"YPosition": 150,
+		"Align": "CentreLeft",
+		"ShowInResults": true
+	},
+	"KeyOverlay": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1
+	},
+	"ScoreBoard": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1,
+		"HideOthers": false
+	},
+	"Mods": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1,
+		"HideInReplays": false,
+		"FoldInReplays": false
+	},
+	"Boundaries": {
+		"Enabled": true,
+		"BorderThickness": 1,
+		"BorderFill": 1,
+		"BorderColor": {
+			"Hue": 0,
+			"Saturation": 0,
+			"Value": 1
+		},
+		"BorderOpacity": 1,
+		"BackgroundColor": {
+			"Hue": 0,
+			"Saturation": 1,
+			"Value": 0
+		},
+		"BackgroundOpacity": 0.5
+	},
+	"ShowResultsScreen": true,
+	"ResultsScreenTime": 5,
+	"ShowWarningArrows": true
+}
+```
+
 ### HitErrorMeter:
 **Show (True/False):** Shows/Hides the hit error meter. <br><br>
 **Scale (Number):** Scale multiplier for the hit error meter. <br><br>
