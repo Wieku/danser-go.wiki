@@ -1,4 +1,4 @@
-## Default values:
+# Default values:
 ```json
 "Audio": {
 	"GeneralVolume": 0.5,
@@ -18,26 +18,17 @@
 }
 ```
 
-## Options
+# Options
 
-#### GeneralVolume
-
-* Type: **Decimal**
-* Range: **0..1**
+### GeneralVolume (Type: **Decimal**, Range: **0..1**)
 
 Sets the master volume for music and all sound effects
 
-#### GeneralVolume
-
-* Type: **Decimal**
-* Range: **0..1**
+### MusicVolume (Type: **Decimal**, Range: **0..1**)
 
 Sets the music volume
 
-#### SampleVolume
-
-* Type: **Decimal**
-* Range: **0..1**
+### SampleVolume (Type: **Decimal**, Range: **0..1**)
 
 Sets the volume for all sound effects
 
@@ -48,7 +39,7 @@ Sets the volume for all sound effects
 * `BeatScale (Decimal, 1..inf)` - How much beat dependent thing should be scaled.
 * `BeatUseTimingPoints (True/False)` - Enables/Disables using beatmap timing points for beat instead of music.
 
-### Linux/Unix:
+## Linux/Unix:
 * `BassPlaybackBufferLength (Number)` - Length of the music playback buffer (lower value - less latency)
 * `BassDeviceBufferLength (Number)` - Length of the device buffer (lower value - less latency)
 * `BassUpdatePeriod (Number)` - Number of milliseconds between BASS updates (lower value - less latency)
