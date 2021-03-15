@@ -15,5 +15,5 @@
 ### OsuSkinsDir (Type: String)
 ``Path to the folder with your osu! skins. (Needs double backslashes!)`` <br><br>
 
-### DiscordPresenceOn (Type: Boolean, Range: True/False)
+### DiscordPresenceOn (Type: Boolean, Range: true/false)
 ``Enables/Disables rich presence for Danser in Discord.`` <br><br>
