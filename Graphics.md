@@ -16,28 +16,28 @@
 # Options
 
 ### Width (Type: Integer)
-``Fullscreen window width.`` <br><br>
+  Fullscreen window width. <br><br>
 
 ### Height (Type: Integer)
-``Fullscreen window height.`` <br><br>
+  Fullscreen window height. <br><br>
 
 ### WindowWidth (Type: Integer)
-``Windowed window width.`` <br><br>
+  Windowed window width. <br><br>
 
 ### WindowHeight (Type: Integer)
-``Windowed window height.`` <br><br>
+  Windowed window height. <br><br>
 
 ### Fullscreen (Type: Boolean, Range: true/false)
-``Enables/Disables fullscreen mode.`` <br><br>
+  Enables/Disables fullscreen mode. <br><br>
 
 ### VSync (Type: Boolean, Range: true/false)
-``Enables/Disables Vertical Synchronization.`` <br><br>
+  Enables/Disables Vertical Synchronization. <br><br>
 
 ### FPS Cap (Type: Integer)
-``Sets a cap for FPS. (0 is Unlimited)`` <br><br>
+  Sets a cap for FPS. (0 is Unlimited) <br><br>
 
 ### MSAA (Type: Integer)
-``Anti-aliasing multipler. (0 - 16)`` <br><br>
+  Anti-aliasing multipler. (0 - 16) <br><br>
 
 ### ShowFPS (Type: Boolean, Range: true/false)
-``Enables/Disables fps counter in the corner.`` <br><br>
+  Enables/Disables fps counter in the corner. <br><br>
