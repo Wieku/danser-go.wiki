@@ -122,8 +122,8 @@
 **Show (True/False):** Shows/Hides the mods. <br><br>
 **Scale (Number):** Scale multiplier for the mods. <br><br>
 **Opacity (Number):** Opacity for the mods. <br><br>
-**HideInReplays (True/False):** Hides mods in replays. <br><br>
-**FoldInReplays (True/False):** Shows mods in the beggining and hides them before gameplay in replays. <br><br>
+**HideInReplays (True/False):** Shows mods at the beginning and hides them at the start of drain time in replays. <br><br>
+**FoldInReplays (True/False):** Mod icons are closer to each other like in play mode. <br><br>
 
 ### Boundaries
 **Enabled (True/False):** Enables/Disables the boundaries. <br><br>
