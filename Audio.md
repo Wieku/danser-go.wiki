@@ -32,16 +32,42 @@
 
   Sets the volume for all sound effects
 
-* `Offset (Number)` - Music offset in milliseconds.
-* `HitsoundPositionMultiplier (Decimal)` - Sets how much hitsounds should be panned.
-* `IgnoreBeatmapSamples (True/False)` - Enable/Disable Beatmap hitsounds.
-* `IgnoreBeatmapSampleVolume (True/False)` - Ignores changes in sample volume made by the map.
-* `BeatScale (Decimal, 1..inf)` - How much beat dependent thing should be scaled.
-* `BeatUseTimingPoints (True/False)` - Enables/Disables using beatmap timing points for beat instead of music.
+### Offset (Type: Integer)
+
+  Music offset in milliseconds
+
+### HitsoundPositionMultiplier (Type: Decimal)
+
+  Sets how much hitsounds should be panned
+
+### IgnoreBeatmapSamples (Type: Boolean, Range: true/false)
+
+  Enables/Disables Beatmap hitsounds
+
+### IgnoreBeatmapSampleVolume (Type: Boolean, Range: true/false)
+
+  Ignores changes in sample volume made by the map
+
+### BeatScale (Type: Decimal, Range: 1..inf)
+
+  How much beat dependent thing should be scaled.
+
+### BeatUseTimingPoints (Type: Boolean, Range: true/false)
+
+  Enables/Disables using Beatmap timing points instead of music for beat-sensitive elements (besides cookie)
 
 ## Linux/Unix:
-* `BassPlaybackBufferLength (Number)` - Length of the music playback buffer (lower value - less latency)
-* `BassDeviceBufferLength (Number)` - Length of the device buffer (lower value - less latency)
-* `BassUpdatePeriod (Number)` - Number of milliseconds between BASS updates (lower value - less latency)
 
-If you have problems with choppy audio on Linux you need to fiddle with the settings above.
+If you have problems with choppy audio on Linux you need to fiddle with the settings below.
+
+### BassPlaybackBufferLength (Type: Integer)
+
+  Length of the music playback buffer (lower value - less latency)
+
+### BassDeviceBufferLength (Type: Integer)
+
+  Length of the device buffer (lower value - less latency)
+
+### BassUpdatePeriod (Type: Integer)
+
+  Number of milliseconds between BASS updates (lower value - less latency)
