@@ -22,15 +22,15 @@
 
 ### GeneralVolume (Type: **Decimal**, Range: **0..1**)
 
-    Sets the master volume for music and all sound effects
+  Sets the master volume for music and all sound effects</p>
 
 ### MusicVolume (Type: **Decimal**, Range: **0..1**)
 
-    Sets the music volume
+  Sets the music volume
 
 ### SampleVolume (Type: **Decimal**, Range: **0..1**)
 
-    Sets the volume for all sound effects
+  Sets the volume for all sound effects
 
 * `Offset (Number)` - Music offset in milliseconds.
 * `HitsoundPositionMultiplier (Decimal)` - Sets how much hitsounds should be panned.
