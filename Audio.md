@@ -1,3 +1,22 @@
+```json
+"Audio": {
+	"GeneralVolume": 0.5,
+	"MusicVolume": 0.5,
+	"SampleVolume": 0.5,
+	"Offset": 0,
+	"HitsoundPositionMultiplier": 1,
+	"IgnoreBeatmapSamples": false,
+	"IgnoreBeatmapSampleVolume": false,
+	"BeatScale": 1.2,
+	"BeatUseTimingPoints": false,
+	"Linux/Unix": {
+		"BassPlaybackBufferLength": 100,
+		"BassDeviceBufferLength": 10,
+		"BassUpdatePeriod": 5
+	}
+}
+```
+
 **GeneralVolume (Number):** Multiplier for **MusicVolume** and **SampleVolume**. (0-1) <br><br>
 **MusicVolume (Number):** Music percentage. (0-1) <br><br>
 **SampleVolume (Number):** Sample percentage. (0-1) <br><br>
