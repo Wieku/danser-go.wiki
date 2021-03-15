@@ -1,20 +1,3 @@
-## Audio:
-
-* **GeneralVolume (Number):** Multiplier for **MusicVolume** and **SampleVolume**. (0-1)
-* **MusicVolume (Number):** Music percentage. (0-1)
-* **SampleVolume (Number):** Sample percentage. (0-1)
-* **Offset (Number):** Music offset in milliseconds.
-* **HitsoundPositionMultiplier (Number):** Moves hitsounds, More = Right, Less = Left. (2 Max)
-* **IgnoreBeatmapSamples (True/False):** Enable/Disable beatmaps hitsound samples.
-* **IgnoreBeatmapSampleVolume (True/False):** Ignores changes in sample volume made by the map.
-* **BeatScale (Number):** How much beat dependent thing should be scaled. (1 Min)
-* **BeatUseTimingPoints (True/False):** Enables/Disables using beatmap timing points for beat instead of music.
-
-### Linux/Unix:
-* **BassPlaybackBufferLength (Number):**
-* **BassDeviceBufferLength (Number):**
-* **BassUpdatePeriod (Number):**
-
 ## Default values:
 ```json
 "Audio": {
@@ -34,3 +17,40 @@
 	}
 }
 ```
+
+## Options
+
+#### GeneralVolume
+
+* Type: **Decimal**
+* Range: **0..1**
+
+Sets the master volume for music and all sound effects
+
+#### GeneralVolume
+
+* Type: **Decimal**
+* Range: **0..1**
+
+Sets the music volume
+
+#### SampleVolume
+
+* Type: **Decimal**
+* Range: **0..1**
+
+Sets the volume for all sound effects
+
+* `Offset (Number)` - Music offset in milliseconds.
+* `HitsoundPositionMultiplier (Decimal)` - Sets how much hitsounds should be panned.
+* `IgnoreBeatmapSamples (True/False)` - Enable/Disable Beatmap hitsounds.
+* `IgnoreBeatmapSampleVolume (True/False)` - Ignores changes in sample volume made by the map.
+* `BeatScale (Decimal, 1..inf)` - How much beat dependent thing should be scaled.
+* `BeatUseTimingPoints (True/False)` - Enables/Disables using beatmap timing points for beat instead of music.
+
+### Linux/Unix:
+* `BassPlaybackBufferLength (Number)` - Length of the music playback buffer (lower value - less latency)
+* `BassDeviceBufferLength (Number)` - Length of the device buffer (lower value - less latency)
+* `BassUpdatePeriod (Number)` - Number of milliseconds between BASS updates (lower value - less latency)
+
+If you have problems with choppy audio on Linux you need to fiddle with the settings above.
