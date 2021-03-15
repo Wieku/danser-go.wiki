@@ -1,3 +1,17 @@
+```json
+"Graphics": {
+	"Width": 1920,
+	"Height": 1080,
+	"WindowWidth": 1440,
+	"WindowHeight": 810,
+	"Fullscreen": true,
+	"VSync": false,
+	"FPSCap": 0,
+	"MSAA": 0,
+	"ShowFPS": true
+}
+```
+
 **Width (Number):** Fullscreen window width. <br><br>
 **Height (Number):** Fullscreen window height. <br><br>
 **WindowWidth (Number):** Windowed window width. <br><br>
