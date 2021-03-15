@@ -10,10 +10,10 @@
 # Options
 
 ### OsuSongsDir (Type: String)
-``Path to the folder with your osu! songs. (Needs double backslashes!)`` <br><br>
+  Path to the folder with your osu! songs. (Needs double backslashes!) <br><br>
 
 ### OsuSkinsDir (Type: String)
-``Path to the folder with your osu! skins. (Needs double backslashes!)`` <br><br>
+  Path to the folder with your osu! skins. (Needs double backslashes!) <br><br>
 
 ### DiscordPresenceOn (Type: Boolean, Range: true/false)
-``Enables/Disables rich presence for Danser in Discord.`` <br><br>
+  Enables/Disables rich presence for Danser in Discord. <br><br>
