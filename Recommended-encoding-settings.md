@@ -9,18 +9,18 @@ Generally, GTX 9xx or newer cards will have HEVC support while GTX 6xx or newer 
 "Encoder": "h264_nvenc"
 "EncoderOptions": "-rc constqp -qp 18"
 "Profile": "high"
-"Preset": "slow"
+"Preset": "p7"
 ```
-Presets `fast` or `medium` are not worth using, as they offer next to no performance benefits while decreasing encoding efficiency. Sane values for QP are from 8 to 26, where lower numbers mean higher quality. Profile can be set to `high`, `main` or `baseline`, however there is no point using anything other than `high`.
+Faster presets are not worth using, as they offer next to no performance benefits while significantly decreasing encoding efficiency. Sane values for QP are from 8 to 26, where lower numbers mean higher quality. Profile can be set to `high`, `main` or `baseline`, however there is no point using anything other than `high`.
 
 ### HEVC:
 ```
 "Encoder": "hevc_nvenc"
-"EncoderOptions": "-rc constqp -qp 18"
+"EncoderOptions": "-rc constqp -qp 20"
 "Profile": "main"
-"Preset": "slow"
+"Preset": "p7"
 ```
-Presets `fast` or `medium` are not worth using, as they offer next to no performance benefits while decreasing encoding efficiency. Sane values for QP are from 10 to 28, where lower numbers mean higher quality.
+Faster presets are not worth using, as they offer next to no performance benefits while significantly decreasing encoding efficiency. Sane values for QP are from 10 to 28, where lower numbers mean higher quality.
 ## Intel
 **Check QuickSync compatibility here:** https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video#Hardware_decoding_and_encoding
 
@@ -57,10 +57,10 @@ Presets range from ultrafast to placebo. Slowest sane preset is `veryslow`, `ult
 ```
 "Encoder": "libx265"
 "EncoderOptions": "-crf 18"
-"Profile": "medium"
+"Profile": "main"
 "Preset": "fast"
 ```
-Presets range from ultrafast to placebo. Slowest sane preset is `slow`, if you need `faster` to sustain normal speeds it's better of to use H264 instead. Sane values for CRF are from 10 to 28, where lower numbers mean higher quality.
+Presets range from ultrafast to placebo. Slowest sane preset is `slow`, if you need `faster` to sustain normal speeds it's better off to use H264 instead. Sane values for CRF are from 10 to 28, where lower numbers mean higher quality.
 # Audio
 ###  AAC (default):
 ```
