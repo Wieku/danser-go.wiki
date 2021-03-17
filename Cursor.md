@@ -43,35 +43,57 @@
 # Options
 
 ### TrailStyle (Type: Integer, Range 1..4)
+
   Changes between different trail styles.
 
+  Available styles:
+
+   `1` - Unified color
+
+   `2` - Distance-based rainbow
+
+   `3` - Time-based rainbow
+
+   `4` - Constant gradient
+
 ### Style23Speed (Type: Decimal)
+
   Determines the speed for styles 2 & 3.
 
 ### Style4Shift (Type: Decimal)
+
   Determines the shift for style 4.
+
+  Value of 1 means that hue at the end of the trail will be shifted by 360°
 
 ## Colors:
 
 ### EnableRainbow (Type: Boolean, Range: true/false)
+
   Enables/Disables rainbow for the cursor.
 
 ### RainbowSpeed (Type: Integer)
+
   Determines the speed for the rainbow.
 
 ### BaseColor (Type: HSV)
+
   Determines the starting color for the cursor.
 
 ### EnableCustomHueOffset (Type: Boolean, Range: true/false)
+
   Enables/Disables custom hue offset.
 
 ### HueOffset (Type: Integer)
+
   Determines the hue offset.
 
 ### FlashToTheBeat (Type: Boolean, Range: true/false)
+
   Enables/Disables flashing to the beat.
 
 ### FlashAmplitude (Type: Integer)
+
   Determines the amplitude for the flashing to the beat.
 
 ##
