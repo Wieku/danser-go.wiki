@@ -43,7 +43,7 @@
   Encoder for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended encoders.
 
 ### EncoderOptions (Type: String)
-  Encoder settings for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for 
+  Encoder settings for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for<br>
   recommended encoder settings.
 
 ### Profile (Type: String)
@@ -56,7 +56,7 @@
   Filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html) for available filters.
 
 ### AudioCodec (Type: String)
-  Audio codecs for ffmpeg, see [this page of the ffmpeg documentation[(https://ffmpeg.org/ffmpeg-codecs.html) for available
+  Audio codecs for ffmpeg, see [this page of the ffmpeg documentation[(https://ffmpeg.org/ffmpeg-codecs.html) for available<br>
   audio codecs.
 
 ### AudioBitrate (Type: String)
