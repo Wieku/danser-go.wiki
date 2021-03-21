@@ -74,10 +74,10 @@
   Enables/Disables oversampling.
 
 ### OversampleMultiplier (Type: Integer)
-  The amount of created. Example: For **960FPS** with **60 Output FPS** I would set the **OversampleMultiplier** to **16**.
+  The amount of frames created. For example, to have **960FPS** with **60 Output FPS** the **OversampleMultiplier** needs to be **16**.
 
 ### BlendFrames (Type: Integer)
-  The amount of frames put in one. Example: For **960FPS** with **60 Output FPS** I would set the **BlendFrames** to **16**.
+  The amount of frames to blend together. For example, with **16** BlendFrames, 16 of the frames created will be blended together.
 
 ## BlendWeights:
 
