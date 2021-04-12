@@ -56,7 +56,7 @@
   Filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html) for available filters.
 
 ### AudioCodec (Type: String)
-  Audio codecs for ffmpeg, see [this page of the ffmpeg documentation[(https://ffmpeg.org/ffmpeg-codecs.html) <br>
+  Audio codecs for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-codecs.html) <br>
   for available audio codecs.
 
 ### AudioBitrate (Type: String)
