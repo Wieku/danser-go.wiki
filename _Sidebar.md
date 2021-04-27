@@ -1,0 +1,22 @@
+# Table of Contents
+
+## _Keep in mind that this wiki is not yet finished._
+
+## Basics
+ * [Setup Guide](https://github.com/Wieku/danser-go/wiki/Setup-Guide)
+ * [Knockouts](https://github.com/Wieku/danser-go/wiki/Knockout-Guide)
+ * [Movers](https://github.com/Wieku/danser-go/wiki/Movers)
+
+## Settings.json
+ * [General](https://github.com/Wieku/danser-go/wiki/General)
+ * [Graphics](https://github.com/Wieku/danser-go/wiki/Graphics)
+ * [Audio](https://github.com/Wieku/danser-go/wiki/Audio)
+ * [Input](https://github.com/Wieku/danser-go/wiki/Input)
+ * [Gameplay](https://github.com/Wieku/danser-go/wiki/Gameplay)
+ * [Skin](https://github.com/Wieku/danser-go/wiki/Skin)
+ * [Cursor](https://github.com/Wieku/danser-go/wiki/Cursor)
+ * [Objects](https://github.com/Wieku/danser-go/wiki/Objects)
+ * [Playfield](https://github.com/Wieku/danser-go/wiki/Playfield)
+ * [Dance](https://github.com/Wieku/danser-go/wiki/Dance)
+ * [Knockout](https://github.com/Wieku/danser-go/wiki/Knockout)
+ * [Recording](https://github.com/Wieku/danser-go/wiki/Recording)
