@@ -29,14 +29,14 @@ Generally, Skylake or newer will have HEVC support while Sandy Bridge or newer w
 ### H264:
 ```
 "Encoder": "h264_qsv"
-"EncoderOptions": "-global_quality 10"
+"EncoderOptions": "-global_quality 15"
 "Profile": "high"
 "Preset": "slow"
 ```
 ### HEVC:
 ```
 "Encoder": "hevc_qsv"
-"EncoderOptions": "-global_quality 10"
+"EncoderOptions": "-global_quality 20"
 "Profile": "main"
 "Preset": "slow"
 ```
