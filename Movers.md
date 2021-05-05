@@ -7,6 +7,7 @@ Available movers:
 * aggressive
 * flower
 * momentum ([settings](https://github.com/Wieku/danser-go/wiki/Momentum-Settings))
+* exgon (wacky mode)
 
 
 
