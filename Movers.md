@@ -1,9 +1,9 @@
 Available movers:
 * spline
 * bezier
-* circular
+* circular (circles, circles everywhere!)
 * linear (like osu!auto)
-* axis
+* axis (ever played snake?)
 * aggressive
 * flower
 * momentum ([settings](https://github.com/Wieku/danser-go/wiki/Momentum))
