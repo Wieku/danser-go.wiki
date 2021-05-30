@@ -2,7 +2,7 @@ Available movers:
 * spline
 * bezier
 * circular
-* linear
+* linear (like osu!auto)
 * axis
 * aggressive
 * flower
