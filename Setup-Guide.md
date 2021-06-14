@@ -27,7 +27,9 @@
 	"UnpackOszFiles": true
 },
 ```
-**NOTE: Make sure to include the double backslashes `\\`, or else your danser will not run!**
+&nbsp;&nbsp;&nbsp;&nbsp; **NOTE: Make sure to include the double backslashes `\\`, or else your danser will not run!**
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; After doing so, rerun `./danser -id 0`
 
 ## 5. Running your maps!
 #### &nbsp;&nbsp;&nbsp;&nbsp; Danser is now successfully set up!, to run your maps, use the command format of 
