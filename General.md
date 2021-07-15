@@ -20,5 +20,5 @@
   Enables/Disables rich presence for Danser in Discord. <br><br>
 
 ### UnpackOszFiles (Type: Boolean, Range: true/false)
-  Enables/Disables unpacking beatmap packages (.osz files) in Songs directory.
+  Enables/Disables unpacking beatmap packages (.osz files) in Songs directory.<br>
   osu! may complain about Songs directory tampering.<br><br>
