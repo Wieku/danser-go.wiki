@@ -9,7 +9,10 @@
 	"VSync": false,
 	"FPSCap": 0,
 	"MSAA": 0,
-	"ShowFPS": true
+	"ShowFPS": true,
+	"Experimental": {
+		"UsePersistentBuffers": true
+	}
 }
 ```
 
