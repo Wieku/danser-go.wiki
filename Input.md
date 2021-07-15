@@ -29,7 +29,7 @@
   Enables/Disables mouse buttons. <br><br>
 
 ### MouseHighPrecision (Type: Boolean, Range: true/false)
-  Enables/Disables mouse raw input. Should be set to `false` if absolute pointing device is used. <br><br>
+  Enables/Disables mouse raw input. Should be set to false if absolute pointing device is used. <br><br>
 
 ### MouseSensitivity (Type: Decimal)
   Sets mouse sensitivity if `MouseHighPrecision` is set to true <br><br>
