@@ -3,7 +3,8 @@
 "General": {
 	"OsuSongsDir": "C:\\Users\\User\\AppData\\Local\\osu!\\Songs",
 	"OsuSkinsDir": "C:\\Users\\User\\AppData\\Local\\osu!\\Skins",
-	"DiscordPresenceOn": true
+	"DiscordPresenceOn": true,
+	"UnpackOszFiles": true
 }
 ```
 
@@ -17,3 +18,6 @@
 
 ### DiscordPresenceOn (Type: Boolean, Range: true/false)
   Enables/Disables rich presence for Danser in Discord. <br><br>
+
+### UnpackOszFiles (Type: Boolean, Range: true/false)
+  Enables/Disables unpacking beatmap packages (.osz files) in Songs directory. osu! may complain about Songs directory tampering.<br><br>
