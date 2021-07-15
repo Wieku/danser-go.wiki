@@ -49,4 +49,4 @@
 
 ### UsePersistentBuffers (Type: Boolean, Range: true/false)
 
-  Use persistent buffering for sprite batching. Uses more graphics memory but may speed up rendering on powerful machines.
+  Use persistent buffering for sprite batching. Uses more graphics memory but may rise FPS on powerful machines.
