@@ -11,7 +11,7 @@
 	"MSAA": 0,
 	"ShowFPS": true,
 	"Experimental": {
-		"UsePersistentBuffers": true
+		"UsePersistentBuffers": false
 	}
 }
 ```
@@ -39,8 +39,14 @@
 ### FPS Cap (Type: Integer)
   Sets a cap for FPS. (0 is Unlimited) <br><br>
 
-### MSAA (Type: Integer)
+### MSAA (Type: Integer, Range: 0-16)
   Anti-aliasing multipler. (0 - 16) <br><br>
 
 ### ShowFPS (Type: Boolean, Range: true/false)
   Enables/Disables fps counter in the corner. <br><br>
+
+## Experimental:
+
+### UsePersistentBuffers (Type: Boolean, Range: true/false)
+
+  Use persistent buffering for sprite batching. Uses more graphics memory but may speed up rendering on powerful machines.
