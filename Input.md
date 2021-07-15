@@ -3,17 +3,33 @@
 "Input": {
 	"LeftKey": "Z",
 	"RightKey": "X",
-	"MouseButtonsDisabled": true
+	"RestartKey": "`",
+	"SmokeKey": "C",
+	"MouseButtonsDisabled": true,
+	"MouseHighPrecision": false,
+	"MouseSensitivity": 1
 }
 ```
 
 # Options
 
-### LeftKey (1 Symbol)
+### LeftKey (Type: Symbol)
   Determines left key for play mode. <br><br>
 
-### RightKey (1 Symbol)
+### RightKey (Type: Symbol)
   Determines right key for play mode. <br><br>
 
-### MouseButtonsDisabled (True/False)
+### RestartKey (Type: Symbol)
+  Determines a key for quick restarting danser in play mode. <br><br>
+
+### SmokeKey (Type: Symbol)
+  Determines a key for cursor smoke in play mode. <br><br>
+
+### MouseButtonsDisabled (Type: Boolean, Range: true/false)
   Enables/Disables mouse buttons. <br><br>
+
+### MouseHighPrecision (Type: Boolean, Range: true/false)
+  Enables/Disables mouse raw input. Should be set to `false` if absolute pointing device is used. <br><br>
+
+### MouseSensitivity (Type: Float)
+  Sets mouse sensitivity if `MouseHighPrecision` is set to true <br><br>
