@@ -78,7 +78,7 @@
 
 ### BlendFrames (Type: Integer)
   The amount of frames to blend together. For example, with **16** BlendFrames, 16 of the frames created will be blended <br>
-  together.
+  together. For the best results, this value should be around 1.5-2x of whatever you put for OversampleMultiplier.
 
 ## BlendWeights:
 
