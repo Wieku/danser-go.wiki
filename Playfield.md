@@ -1,1 +1,70 @@
-a
+# Default values:
+```json
+"Playfield":{
+	"DrawObjects":true,
+	"DrawCursors":true,
+	"Scale":1,
+	"OsuShift":false,
+	"ShiftY":0,
+	"ShiftX":0,
+	"ScaleStoryboardWithPlayfield":false,
+	"LeadInTime":5,
+	"LeadInHold":2,
+	"FadeOutTime":5,
+	"SeizureWarning":{
+		"Enabled":true,
+		"Duration":5
+	},
+	"Background":{
+		"LoadStoryboards":true,
+		"LoadVideos":false,
+		"FlashToTheBeat":false,
+		"Dim":{
+			"Intro":0,
+			"Normal":0.95,
+			"Breaks":0.5
+		},
+		"Parallax":{
+			"Amount":0.1,
+			"Speed":0.5
+		},
+		"Blur":{
+			"Enabled":false,
+			"Values":{
+				"Intro":0,
+				"Normal":0.6,
+				"Breaks":0.3
+			}
+		},
+		"Triangles":{
+			"Enabled":false,
+			"Shadowed":true,
+			"DrawOverBlur":true,
+			"ParallaxMultiplier":0.5,
+			"Density":1,
+			"Scale":1,
+			"Speed":1
+		}
+	},
+	"Logo":{
+		"DrawSpectrum":false,
+		"Dim":{
+			"Intro":0,
+			"Normal":1,
+			"Breaks":1
+		}
+	},
+	"Bloom":{
+		"Enabled":false,
+		"BloomToTheBeat":true,
+		"BloomBeatAddition":0.3,
+		"Threshold":0,
+		"Blur":0.6,
+		"Power":0.7
+	}
+}
+```
+
+# Options
+
+### Please add more wiki
