@@ -17,6 +17,6 @@
  * [Cursor](https://github.com/Wieku/danser-go/wiki/Cursor)
  * [Objects](https://github.com/Wieku/danser-go/wiki/Objects)
  * [Playfield](https://github.com/Wieku/danser-go/wiki/Playfield)
- * [Dance](https://github.com/Wieku/danser-go/wiki/Dance)
+ * [CursorDance](https://github.com/Wieku/danser-go/wiki/CursorDance)
  * [Knockout](https://github.com/Wieku/danser-go/wiki/Knockout)
  * [Recording](https://github.com/Wieku/danser-go/wiki/Recording)
