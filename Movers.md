@@ -8,6 +8,7 @@ Available movers:
 * flower
 * momentum ([settings](https://github.com/Wieku/danser-go/wiki/Momentum))
 * exgon (wacky mode)
+* pippi
 
 
 
