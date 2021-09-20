@@ -7,7 +7,7 @@
  * [Knockouts](https://github.com/Wieku/danser-go/wiki/Knockout-Guide)
  * [Movers](https://github.com/Wieku/danser-go/wiki/Movers)
 
-## Settings.json
+## settings.json
  * [General](https://github.com/Wieku/danser-go/wiki/General)
  * [Graphics](https://github.com/Wieku/danser-go/wiki/Graphics)
  * [Audio](https://github.com/Wieku/danser-go/wiki/Audio)
@@ -20,3 +20,4 @@
  * [CursorDance](https://github.com/Wieku/danser-go/wiki/CursorDance)
  * [Knockout](https://github.com/Wieku/danser-go/wiki/Knockout)
  * [Recording](https://github.com/Wieku/danser-go/wiki/Recording)
+   * [Recommended encoding settings](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings)
