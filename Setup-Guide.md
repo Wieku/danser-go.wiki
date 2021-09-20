@@ -15,7 +15,7 @@
 <img src="https://meloons.xyz/danser/images/powershell.gif" alt="Opening powershell into danser folder"/>
 
 ## 4. Run danser for the first time:
-#### &nbsp;&nbsp;&nbsp;&nbsp; While you are in the command line, simply type `./danser -id 0` and hit enter, danser will then generate a database with all of your osu! songs as well as a `settings.json` file, this is how your folder should look like now:
+#### &nbsp;&nbsp;&nbsp;&nbsp; While you are in the command line, simply type `./danser -md5 0` and hit enter, danser will then generate a database with all of your osu! songs as well as a `settings.json` file, this is how your folder should look like now:
 <img src="https://meloons.xyz/danser/images/ran.png" alt="Files after running danser for the first time"/>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp; If danser didn't make a `danser.db` file, than it means that your osu! directory is in an irregular folder, the fix is easy however, simply open the `settings.json` file and change the `OsuSongsDirectory` as well as the `OsuSkinsDirectory` to the folder of your osu! installation, in the section that looks like this:
@@ -29,7 +29,7 @@
 ```
 &nbsp;&nbsp;&nbsp;&nbsp; **NOTE: Make sure to include the double backslashes `\\`, or else your danser will not run!**
 
-#### &nbsp;&nbsp;&nbsp;&nbsp; After doing so, rerun `./danser -id 0`
+#### &nbsp;&nbsp;&nbsp;&nbsp; After doing so, rerun `./danser -md5 0`
 
 ## 5. Running your maps!
 #### &nbsp;&nbsp;&nbsp;&nbsp; Danser is now successfully set up!, to run your maps, use the command format of 
