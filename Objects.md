@@ -135,7 +135,7 @@
 
 ### DrawSliderFollowCircle (Type: Boolean, Range: true/false)
 
-  Enables/Disables the rendering of slider ball.
+  Enables/Disables the rendering of sliderball.
 
 ### DrawScorePoints (Type: Boolean, Range: true/false)
 
@@ -143,15 +143,15 @@
 
 ### SliderMerge (Type: Boolean, Range: true/false)
 
-  Enables/Disables the merging of slider bodies.
+  Enables/Disables the merging of sliders bodies.
 
 ### SliderDistortions (Type: Boolean, Range: true/false)
 
-  Enables/Disables slider distortions (For better representation of certain Aspire maps.)
+  Enables/Disables sliders distortions (For better representation of certain Aspire maps.)
 
 ### BorderWidth (Type: Integer)
 
-  Set the thickness of slider's border.
+  Set the thickness of sliders border.
 
 ## Quality
 
@@ -161,7 +161,7 @@
 
 ### PathLevelOfDetail (Type: Integer)
 
- Set the LOD for slider's path
+ Set the LOD for sliders path
 
 ##
 
@@ -169,24 +169,21 @@
 
 ### In (Type: Boolean, Range: true/false)
 
-  Enables the snaking in for slider's body.
+  Enables the snaking in for sliders body.
 
 ### Out (Type: Boolean, Range: true/false)
 
-  Enables the snaking out for slider's body.
+  Enables the snaking out for sliders body.
 
 ### DurationMultiplier (Type: Integer)
 
-  Set the duration multiplier for slider's snaking animation (Higher values = longer time for the slider to complete its snaking animation)
+  Set the duration multiplier for sliders snaking animation (Higher values = longer time for the sliders to complete their snaking animation)
 
 ### FadeMultiplier (Type: Integer)
 
-  Set the duration multiplier for slider's fade in/out animation (Higher values = longer time for the slider to complete its fading animation)
+  Set the duration multiplier for sliders fade in/out animation (Higher values = longer time for the sliders to complete their fade animation)
 
 ##
-
-
-## Colors:
 
 ### MandalaTextureTrigger (Type: Integer)
 
@@ -196,9 +193,7 @@ Set the number of cursor needed to trigger Mandala mode
 
 Set the alpha for Mandala textures
 
-### EnableRainbow (Type: Boolean, Range: true/false)
-
-  Enables/Disables rainbow for the cursor.
+## Colors:
 
 ### RainbowSpeed (Type: Integer)
 
@@ -224,7 +219,7 @@ Set the alpha for Mandala textures
 
   Determines the amplitude for the flashing to the beat.
 
-##
+## 
 
 ### UseComboColors (Type: Boolean, Range: true/false)
 
@@ -232,21 +227,21 @@ Set the alpha for Mandala textures
 
 ## ComboColors (Type: HSV)
 
-  Determines the color of the custom combo colors. (Can be copy-pasted to allow for more custom colors. Example:)
+  Determines the color of the custom combo colors. (Can be stacked to allow for more custom colors. Example:)
 
 ```json
 "ComboColors": [
-				{
-					"Hue": 0,
-					"Saturation": 1,
-					"Value": 1
-				}
-				{
-					"Hue": 100,
-					"Saturation": 1,
-					"Value": 1
-				}
-			],
+			{
+				"Hue": 0,
+				"Saturation": 1,
+				"Value": 1
+			}
+			{
+				"Hue": 100,
+				"Saturation": 1,
+				"Value": 1
+			}
+		],
 ```
 
 ### UseSkinComboColors (Type: Boolean, Range: true/false)
@@ -265,7 +260,7 @@ Set the alpha for Mandala textures
 
 ### SliderBallTint (Type: Boolean, Range: true/false)
 
-  Enables/Disables the tinting of the slider ball
+  Enables/Disables the tinting of the sliderball
 
 ##
 
@@ -275,37 +270,7 @@ Set the alpha for Mandala textures
 
   Enables/Disables the usage of hitcircles color for the slider border.
 
-## Colors:
-
-### EnableRainbow (Type: Boolean, Range: true/false)
-
-  Enables/Disables rainbow for the cursor.
-
-### RainbowSpeed (Type: Integer)
-
-  Determines the speed for the rainbow.
-
-### BaseColor (Type: HSV)
-
-  Determines the starting color for the slider border.
-
-### EnableCustomHueOffset (Type: Boolean, Range: true/false)
-
-  Enables/Disables custom hue offset.
-
-### HueOffset (Type: Integer)
-
-  Determines the hue offset.
-
-### FlashToTheBeat (Type: Boolean, Range: true/false)
-
-  Enables/Disables flashing to the beat.
-
-### FlashAmplitude (Type: Integer)
-
-  Determines the amplitude for the flashing to the beat.
-
-##
+## Colors: Refer [here](https://github.com/Wieku/danser-go/wiki/Objects#colors)
 
 ### EnableCustomGradientOffset (Type: Boolean, Range: true/false)
 
@@ -319,9 +284,9 @@ Set the alpha for Mandala textures
 
 ### UseHitCircleColor (Type: Boolean, Range: true/false)
 
-  Enables/Disables the usage of hitcircles color for the slider border.
+  Enables/Disables the usage of hitcircles color for the sliders border.
 
-## Colors:
+## Colors: Refer [here](https://github.com/Wieku/danser-go/wiki/Objects#colors)
 
 ### EnableRainbow (Type: Boolean, Range: true/false)
 
@@ -333,7 +298,7 @@ Set the alpha for Mandala textures
 
 ### BaseColor (Type: HSV)
 
-  Determines the starting color for the slider border.
+  Determines the starting color for the sliders border.
 
 ### EnableCustomHueOffset (Type: Boolean, Range: true/false)
 
@@ -355,16 +320,16 @@ Set the alpha for Mandala textures
 
 ### InnerOffset (Type: Decimal)
 
-  Determines the offset for the inner part of the slider body.
+  Determines the offset for the inner part of the sliders body.
 
 ### OuterOffset (Type: Decimal)
 
-  Determines the offset for the outer part of the slider body.
+  Determines the offset for the outer part of the sliders body.
 
 ### InnerAlpha (Type: Decimal)
 
-  Determines the alpha for the inner part of the slider body.
+  Determines the alpha for the inner part of the sliders body.
 
 ### OuterAlpha (Type: Decimal)
 
-  Determines the alpha for the outer part of the slider body.
+  Determines the alpha for the outer part of the sliders body.
