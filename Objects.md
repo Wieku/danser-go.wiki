@@ -187,11 +187,11 @@
 
 ### MandalaTextureTrigger (Type: Integer)
 
-Set the number of cursor needed to trigger Mandala mode
+  Set the number of cursor needed to trigger Mandala mode
 
 ### MandalaTexturesAlpha (Type: Integer)
 
-Set the alpha for Mandala textures
+  Set the alpha for Mandala textures
 
 ## Colors:
 
@@ -288,35 +288,6 @@ Set the alpha for Mandala textures
 
 ## Colors: Refer [here](https://github.com/Wieku/danser-go/wiki/Objects#colors)
 
-### EnableRainbow (Type: Boolean, Range: true/false)
-
-  Enables/Disables rainbow for the cursor.
-
-### RainbowSpeed (Type: Integer)
-
-  Determines the speed for the rainbow.
-
-### BaseColor (Type: HSV)
-
-  Determines the starting color for the sliders border.
-
-### EnableCustomHueOffset (Type: Boolean, Range: true/false)
-
-  Enables/Disables custom hue offset.
-
-### HueOffset (Type: Integer)
-
-  Determines the hue offset.
-
-### FlashToTheBeat (Type: Boolean, Range: true/false)
-
-  Enables/Disables flashing to the beat.
-
-### FlashAmplitude (Type: Integer)
-
-  Determines the amplitude for the flashing to the beat.
-
-##
 
 ### InnerOffset (Type: Decimal)
 
