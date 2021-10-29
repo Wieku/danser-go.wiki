@@ -6,6 +6,7 @@
  * [Setup Guide](https://github.com/Wieku/danser-go/wiki/Setup-Guide)
  * [Knockouts](https://github.com/Wieku/danser-go/wiki/Knockout-Guide)
  * [Movers](https://github.com/Wieku/danser-go/wiki/Movers)
+ * [FFmpeg](https://github.com/Wieku/danser-go/wiki/FFmpeg)
 
 ## settings.json
  * [General](https://github.com/Wieku/danser-go/wiki/General)
