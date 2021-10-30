@@ -3,7 +3,6 @@ To use certain features in danser, which is background video playback and offscr
 
 # How to install (Windows)
 
-## Download
 Download **win64-gpl-shared** latest version from https://github.com/BtbN/FFmpeg-Builds/releases
 
 ## Installation only for danser
