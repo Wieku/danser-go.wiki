@@ -1,7 +1,7 @@
-# FFmpeg
+# Introduction
 To use certain features in danser, which is background video playback and offscreen recording, you need to have ffmpeg and ffprobe CLI tools installed.
 
-## Windows
+## How to install (Windows)
 
 ### Download
 Download **win64-gpl-shared** latest version from https://github.com/BtbN/FFmpeg-Builds/releases
@@ -18,5 +18,5 @@ Extract everything (you can skip ffplay) from bin directory to danser's director
 ![](https://img.wieku.me/21/2021-10-30_02-02-06_mDCVZ.gif)
 4. You need to close the console window (if you had it opened) and open it again, otherwise it won't notice that FFmpeg had been installed.
 
-## Linux
+## How to install (Linux)
 Download an `ffmpeg` package using package manager installed on your system, eventually do the same as in [#Installation only for danser](https://github.com/Wieku/danser-go/wiki/FFmpeg#installation-only-for-danser) but download `linux64-gpl-shared` version of FFmpeg
