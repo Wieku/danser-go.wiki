@@ -11,7 +11,7 @@ Extract everything (you can skip ffplay) from bin directory to danser's director
 
 ## Global installation (because FFmpeg is cool)
 1. Create an `FFmpeg` directory in `C:\Program Files\`, so `C:\Program Files\FFmpeg`
-2. Extract everything from downloaded archive to the newly created directory:
+2. Extract everything from downloaded archive to the newly created directory so it looks like this:
 ![](https://img.wieku.me/21/2021-10-30_01-53-54_XdLCi.png)
 3. Add `C:\Program Files\FFmpeg\bin` directory to System's Path:
 ![](https://img.wieku.me/21/2021-10-30_02-02-06_mDCVZ.gif)
