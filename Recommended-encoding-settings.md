@@ -65,12 +65,12 @@ Presets range from ultrafast to placebo. Slowest sane preset is `slow`, if you n
 ###  AAC (default):
 ```
 "AudioCodec": "aac",
-"AudioBitrate": "320k",
+"AudioOptions": "-b:a 320k",
 ```
 AAC is not a very efficient codec, nonetheless it is widely supported and as such is the default. Sane bitrates range from 128k to 320k.
 ### Opus:
 ```
 "AudioCodec": "libopus",
-"AudioBitrate": "192k",
+"AudioOptions": "-b:a 192k",
 ```
 Opus is much more efficient than AAC, however it isn't supported by many editing software and you might need to install a third party video player to play this. Sane bitrates range from 64k to 192k (there is almost no benefit from going over 192k, since beatmap audio and hitsounds are usually not very high quality).
