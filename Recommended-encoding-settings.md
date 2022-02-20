@@ -9,7 +9,7 @@ Generally, GTX 9xx or newer cards will have HEVC support while GTX 6xx or newer 
 "Encoder": "h264_nvenc"
 "EncoderOptions": "-rc constqp -qp 18"
 "Profile": "high"
-"Preset": "slow"
+"Preset": "p7"
 ```
 Faster presets are not worth using, as they offer next to no performance benefits while significantly decreasing encoding efficiency. Sane values for QP are from 8 to 26, where lower numbers mean higher quality. Profile can be set to `high`, `main` or `baseline`, however there is no point using anything other than `high`.
 
