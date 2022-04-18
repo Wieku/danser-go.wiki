@@ -4,6 +4,7 @@
 	"FrameWidth": 1920,
 	"FrameHeight": 1080,
 	"FPS": 60,
+	"EncodingFPSCap": 0,
 	"Encoder": "libx264",
 	"EncoderOptions": "-crf 14",
 	"Profile": "high",
@@ -11,9 +12,11 @@
 	"PixelFormat": "yuv420p",
 	"Filters": "",
 	"AudioCodec": "aac",
-	"AudioBitrate": "320k",
+	"AudioOptions": "-b:a 320k",
+	"AudioFilters": "",
 	"OutputDir": "videos",
 	"Container": "mp4",
+	"ShowFFmpegLogs": true,
 	"MotionBlur": {
 		"Enabled": false,
 		"OversampleMultiplier": 3,
@@ -30,66 +33,35 @@
 
 # Options
 
-### FrameWidth (Type: Integer)
-  Width of the output video in pixels.
-
-### FrameHeight (Type: Integer)
-  Height of the output video in pixels.
-
-### FPS (Type: Integer)
-  Frames per second of the output video.
-
-### Encoder (Type: String)
-  Encoder for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended encoders.
-
-### EncoderOptions (Type: String)
-  Encoder settings for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for<br>
-  recommended encoder settings.
-
-### Profile (Type: String)
-  Profile for the encoder, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended profiles.
-
-### PixelFormat (Type: String)
-  Pixel format for the output video.
-
-### Filters (Type: String) 
-  Filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html) for available filters.
-
-### AudioCodec (Type: String)
-  Audio codecs for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-codecs.html) <br>
-  for available audio codecs.
-
-### AudioBitrate (Type: String)
-  Audio bitrate for the output video in bits.
-
-### OutputDir (Type: String)
-  Output directory for the video.
-
-### Container (Type: String)
-  The video container.
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| FrameWidth | Integer | N/A | Width of the output video in pixels |
+| FrameHeight | Integer | N/A | Height of the output video in pixels |
+| FPS | Integer | N/A | Frames per second of the output video |
+| Encoder | String | N/A | Encoder for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended encoders |
+| EncoderOptions | String | N/A | Encoder settings for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended encoder settings |
+| Profile | String | N/A | Profile for the encoder, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended profiles |
+| PixelFormat | String | N/A | Pixel format for the output video |
+| Filters | String) | N/A | Filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html) for available filters |
+| AudioCodec | String | N/A | Audio codecs for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-codecs.html) for available audio codecs |
+| AudioOptions | String | N/A | Encoder settings for audio, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended encoder settings |
+| AudioFilters | String | N/A | Filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html) for available filters |
+| OutputDir | String | N/A | Output directory for the video |
+| Container | String | N/A | The video container |
 
 ## MotionBlur:
 
-### Enabled (Type: Boolean, Range: true/false)
-  Enables/Disables oversampling.
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Enabled | Boolean | true/false | Enables/Disables oversampling |
+| OversampleMultiplier | Integer | N/A | The amount of frames created. For example, to have **960FPS** with **60 Output FPS** the **OversampleMultiplier** needs to be **16** |
+| BlendFrames | Integer | N/A | The amount of frames to blend together. For example, with **16** BlendFrames, 16 of the frames created will be blended together. For the best results, this value should be around 1.5-2x of whatever you put for OversampleMultiplier |
 
-### OversampleMultiplier (Type: Integer)
-  The amount of frames created. For example, to have **960FPS** with **60 Output FPS** the **OversampleMultiplier** needs to be **16**.
+### BlendWeights:
 
-### BlendFrames (Type: Integer)
-  The amount of frames to blend together. For example, with **16** BlendFrames, 16 of the frames created will be blended <br>
-  together. For the best results, this value should be around 1.5-2x of whatever you put for OversampleMultiplier.
-
-## BlendWeights:
-
-### UseManualWeights (Type: Boolean, Range: true/false)
-  Enables/Disables manual weights.
-
-### ManualWeights (Type: String)
-  
-
-### AutoWeightsID (Type: Integer, Range: 0..29)
-  Automatic weights, see [this wiki page](https://github.com/Wieku/danser-go/wiki/AutoWeightsID) for a list of the IDs.
-
-### GaussWeightsMult (Type: Decimal)
-  Multiplier for gaussian weights.
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| UseManualWeights | Boolean | true/false | Enables/Disables manual weights |
+| ManualWeights | String | N/A | Custom weights in a space separated list, number of weights has to be equal to `BlendFrames` |
+| AutoWeightsID | Integer | 0..29 | Automatic weights, see [this wiki page](https://github.com/Wieku/danser-go/wiki/AutoWeightsID) for a list of the IDs |
+| GaussWeightsMult | Decimal | N/A | Multiplier for gaussian weights |
