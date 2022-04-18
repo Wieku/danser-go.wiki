@@ -4,21 +4,17 @@
 	"OsuSongsDir": "C:\\Users\\User\\AppData\\Local\\osu!\\Songs",
 	"OsuSkinsDir": "C:\\Users\\User\\AppData\\Local\\osu!\\Skins",
 	"DiscordPresenceOn": true,
-	"UnpackOszFiles": true
+	"UnpackOszFiles": true,
+	"VerboseImportLogs": false
 }
 ```
 
 # Options
 
-### OsuSongsDir (Type: String)
-  Path to the folder with your osu! songs. (Needs double backslashes!) <br><br>
-
-### OsuSkinsDir (Type: String)
-  Path to the folder with your osu! skins. (Needs double backslashes!) <br><br>
-
-### DiscordPresenceOn (Type: Boolean, Range: true/false)
-  Enables/Disables rich presence for Danser in Discord. <br><br>
-
-### UnpackOszFiles (Type: Boolean, Range: true/false)
-  Enables/Disables unpacking beatmap packages (.osz files) in Songs directory.<br>
-  osu! may complain about Songs directory tampering.<br><br>
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| OsuSongsDir | String | N/A | Path to the folder with your osu! songs (Needs double backslashes!) |
+| OsuSkinsDir | String | N/A | Path to the folder with your osu! skins (Needs double backslashes!) |
+| DiscordPresenceOn | Bool | true/false | Enables/Disables rich presence for Danser in Discord |
+| UnpackOszFiles | Bool | true/false | Enables/Disables unpacking beatmap packages (.osz files) in Songs directory. osu! may complain about Songs directory tampering |
+| VerboseImportLogs | Bool | true/false | Enables/Disables full import details. If disabled, only failures will be logged |
