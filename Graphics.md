@@ -18,35 +18,20 @@
 
 # Options
 
-### Width (Type: Integer)
-  Fullscreen window width. <br><br>
-
-### Height (Type: Integer)
-  Fullscreen window height. <br><br>
-
-### WindowWidth (Type: Integer)
-  Windowed window width. <br><br>
-
-### WindowHeight (Type: Integer)
-  Windowed window height. <br><br>
-
-### Fullscreen (Type: Boolean, Range: true/false)
-  Enables/Disables fullscreen mode. <br><br>
-
-### VSync (Type: Boolean, Range: true/false)
-  Enables/Disables Vertical Synchronization. <br><br>
-
-### FPS Cap (Type: Integer)
-  Sets a cap for FPS. (0 is Unlimited) <br><br>
-
-### MSAA (Type: Integer, Range: 0-16)
-  Anti-aliasing multipler. (0 - 16) <br><br>
-
-### ShowFPS (Type: Boolean, Range: true/false)
-  Enables/Disables fps counter in the corner. <br><br>
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Width | Integer | >0 | Fullscreen window width |
+| Height | Integer | >0 | Fullscreen window height |
+| WindowWidth | Integer | >0 | Windowed window width |
+| WindowHeight | Integer | >0 | Windowed window height |
+| Fullscreen | Bool | true/false | Enables/Disables fullscreen mode |
+| VSync | Bool | true/false | Enables/Disables Vertical Synchronization |
+| FPSCap | Integer | ≥0 | Sets an FPS limit (0 is unlimited) |
+| MSAA | Integer | 0-16 | Anti-aliasing multipler (0 is off) |
+| ShowFPS | Bool | true/false | Enables/Disables fps counter in the corner |
 
 ## Experimental:
 
-### UsePersistentBuffers (Type: Boolean, Range: true/false)
-
-  Use persistent buffering for sprite batching. Uses more graphics memory but may rise FPS on powerful machines.
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| UsePersistentBuffers | Bool | true/false | Use persistent buffering for sprite batching. Uses more graphics memory but may rise FPS on powerful machines |
