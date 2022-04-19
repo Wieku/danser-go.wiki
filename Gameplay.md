@@ -195,7 +195,7 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the hit error meter |
-| Scale | Decimal | 0-1 | Scale multiplier for the hit error meter |
+| Scale | Decimal | ≥0 | Scale multiplier for the hit error meter |
 | Opacity | Decimal | 0-1 | Opacity for the hit error meter |
 | XOffset | Decimal | N/A | X offset of hit error meter |
 | YOffset | Decimal | N/A | Y offset of hit error meter |
@@ -212,7 +212,7 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the aim error meter |
-| Scale | Decimal | 0-1 | Scale multiplier for the aim error meter |
+| Scale | Decimal | ≥0 | Scale multiplier for the aim error meter |
 | Opacity | Decimal | 0-1 | Opacity for the aim error meter |
 | XPosition | Decimal | N/A | X position of aim error meter |
 | YPosition | Decimal | N/A | Y position of aim error meter |
@@ -231,11 +231,11 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the score |
-| Scale | Decimal | 0-1 | Scale multiplier for the score |
+| Scale | Decimal | ≥0 | Scale multiplier for the score |
 | Opacity | Decimal | 0-1 | Opacity for the score |
 | XOffset | Decimal | N/A | X offset of score meter |
 | YOffset | Decimal | N/A | Y offset of score meter |
-| ProgressBar | String | N/A | Determines how the progress bar looks. (Bar/Pie) |
+| ProgressBar | String | Bar<br>Pie<br>BottomRight<br>Bottom | Determines how the progress bar looks |
 | ShowGradeAlways | Boolean | true/false | Shows/Hides grade in top right corner |
 
 ## HpBar
@@ -243,7 +243,7 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the HP Bar |
-| Scale | Decimal | 0-1 | Scale multiplier for the HP Bar |
+| Scale | Decimal | ≥0 | Scale multiplier for the HP Bar |
 | Opacity | Decimal | 0-1 | Opacity for the HP Bar |
 | XOffset | Decimal | N/A | X offset of the HP Bar |
 | YOffset | Decimal | N/A | Y offset of the HP Bar |
@@ -253,7 +253,7 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the combo |
-| Scale | Decimal | 0-1 | Scale multiplier for the combo |
+| Scale | Decimal | ≥0 | Scale multiplier for the combo |
 | Opacity | Decimal | 0-1 | Opacity for the combo |
 | XOffset | Decimal | N/A | X offset of the combo counter. Changing this value will disable sliding out on breaks |
 | YOffset | Decimal | N/A | Y offset of the combo counter |
@@ -263,13 +263,13 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the PP Counter |
-| Scale | Decimal | 0-1 | Scale multiplier for the PP Counter |
+| Scale | Decimal | ≥0 | Scale multiplier for the PP Counter |
 | Opacity | Decimal | 0-1 | Opacity for the PP Counter |
 | XPosition | Decimal | N/A | Determines the X position for the PP counter |
 | YPosition | Decimal | N/A | Determines the Y position for the PP counter |
 | Color | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the color for the PP counter in HSV |
 | Decimals | Integer | ≥0 | How many decimal points PP texts should have |
-| Align | String | N/A | Determines alingment for the PP counter. (Example: "CentreLeft") |
+| Align | String | See below | Determines alingment for the PP counter. (Example: "CentreLeft") |
 | ShowInResults | Boolean | true/false | Determines if the PP counter will be shown on the results screen |
 | ShowPPComponents | Boolean | true/false | Show Tap,Aim,Flashlight and Acc PP |
 
@@ -278,15 +278,15 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the Hit Counter |
-| Scale | Decimal | 0-1 | Scale multiplier for the Hit Counter |
+| Scale | Decimal | ≥0 | Scale multiplier for the Hit Counter |
 | Opacity | Decimal | 0-1 | Opacity for the Hit Counter |
 | XPosition | Decimal | N/A | Determines the X position for the Hit Counter |
 | YPosition | Decimal | N/A | Determines the Y position for the Hit Counter |
 | Color | List of HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the colors for the Hit counter in HSV. Each counter uses subsequent color from the list. |
 | Spacing | Decimal | ≥0 | Spacing of counters |
 | FontScale | Decimal | ≥0 | Self explanatory |
-| Align | String | N/A | Determines alingment for the Hit Counter. (Example: "CentreLeft") |
-| ValueAlign | String | N/A | Determines alingment for numbers. (Example: "CentreLeft") |
+| Align | String | See below | Determines alingment for the Hit Counter. (Example: "CentreLeft") |
+| ValueAlign | String | See below | Determines alingment for numbers. (Example: "CentreLeft") |
 | Vertical | Boolean | true/false | Should subsequent values be shown downwards |
 | Show300 | Boolean | true/false | Should perfect hits be counted |
 
@@ -295,11 +295,11 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the Strain Graph |
-| Scale | Decimal | 0-1 | Scale multiplier for the Strain Graph |
+| Scale | Decimal | ≥0 | Scale multiplier for the Strain Graph |
 | Opacity | Decimal | 0-1 | Opacity for the Strain Graph |
 | XPosition | Decimal | N/A | Determines the X position for the Strain Graph |
 | YPosition | Decimal | N/A | Determines the Y position for the Strain Graph |
-| Align | String | N/A | Determines alingment for the Strain Graph. (Example: "CentreLeft") |
+| Align | String | [See below](## Alignment_values) | Determines alingment for the Strain Graph. (Example: "CentreLeft") |
 | Width | Decimal | N/A | Determines the width for the Strain Graph. Bigger value means more detailed graph |
 | Height | Decimal | N/A | Determines the height for the Strain Graph |
 | BgColor | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the background color for the Strain Graph |
@@ -310,7 +310,7 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the key overlay |
-| Scale | Decimal | 0-1 | Scale multiplier for the key overlay |
+| Scale | Decimal | ≥0 | Scale multiplier for the key overlay |
 | Opacity | Decimal | 0-1 | Opacity for the key overlay |
 | XOffset | Decimal | N/A | X offset of the key overlay |
 | YOffset | Decimal | N/A | Y offset of the key overlay |
@@ -320,7 +320,7 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the scoreboard |
-| Scale | Decimal | 0-1 | Scale multiplier for the scoreboard |
+| Scale | Decimal | ≥0 | Scale multiplier for the scoreboard |
 | Opacity | Decimal | 0-1 | Opacity for the scoreboard |
 | XOffset | Decimal | N/A | X offset of the scoreboard |
 | YOffset | Decimal | N/A | Y offset of the scoreboard |
@@ -335,7 +335,7 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | Show | Boolean | true/false | Shows/Hides the mods |
-| Scale | Decimal | 0-1 | Scale multiplier for the mods |
+| Scale | Decimal | ≥0 | Scale multiplier for the mods |
 | Opacity | Decimal | 0-1 | Opacity for the mods |
 | XOffset | Decimal | N/A | X offset of the mod display |
 | YOffset | Decimal | N/A | Y offset of the mod display |
@@ -354,3 +354,15 @@
 | BorderOpacity | Decimal | 0-1 | Opacity for the boundaries |
 | BackgroundColor | HSV | N/A | Determines the color of the inside of the boundaries |
 | BackgroundOpacity | Decimal | 0-1 | Opacity of the inside of the boundaries. |
+
+# Alignment values
+
+* TopLeft      
+* Centre      
+* CentreLeft = Left
+* TopRight
+* BottomCentre = Bottom
+* TopCentre = Top
+* CentreRight = Right
+* BottomLeft
+* BottomRight
