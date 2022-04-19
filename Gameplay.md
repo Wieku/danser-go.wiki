@@ -169,18 +169,18 @@
 
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| HitErrorMeter | Custom | N/A | See below |
-| AimErrorMeter | Custom | N/A | See below |
-| Score | Custom | N/A | See below |
-| HpBar | Custom | N/A | See below |
-| ComboCounter | Custom | N/A | See below |
-| PPCounter | Custom | N/A | See below |
-| HitCounter | Custom | N/A | See below |
-| StrainGraph | Custom | N/A | See below |
-| KeyOverlay | Custom | N/A | See below |
-| ScoreBoard | Custom | N/A | See below |
-| Mods | Custom | N/A | See below |
-| Boundaries | Custom | N/A | See below |
+| HitErrorMeter | Custom | N/A | [See below](#hiterrormeter) |
+| AimErrorMeter | Custom | N/A | [See below](#aimerrormeter) |
+| Score | Custom | N/A | [See below](#score) |
+| HpBar | Custom | N/A | [See below](#hpbar) |
+| ComboCounter | Custom | N/A | [See below](#combocounter) |
+| PPCounter | Custom | N/A | [See below](#ppcounter) |
+| HitCounter | Custom | N/A | [See below](#hitcounter) |
+| StrainGraph | Custom | N/A | [See below](#straingraph) |
+| KeyOverlay | Custom | N/A | [See below](#keyoverlay) |
+| ScoreBoard | Custom | N/A | [See below](#scoreboard) |
+| Mods | Custom | N/A | [See below](#mods) |
+| Boundaries | Custom | N/A | [See below](#boundaries) |
 | ShowResultsScreen | Boolean | true/false | Shows the results screen after the play if set to true |
 | ResultsScreenTime | Integer | N/A | The amount of time to show the results screen |
 | ResultsUseLocalTimeZone | Boolean | true/false | Whether results screen should show UTC or user's local time |
@@ -218,7 +218,7 @@
 | YPosition | Decimal | N/A | Y position of aim error meter |
 | PointFadeOutTime | Decimal | N/A | Time in seconds before error disappears |
 | DotScale | Decimal | N/A | Scale of error crosses |
-| Align | String | N/A | Origin of aim error meter |
+| Align | String | [See below](#alignment-values) | Origin of aim error meter |
 | ShowUnstableRate | Boolean | true/false | Shows/Hides the unstable rate |
 | UnstableRateScale | Decimal | 0-1 | Scale multiplier for the unstable rate |
 | UnstableRateDecimals | Integer | ≥0 | How many decimal points UR text should have |
@@ -269,7 +269,7 @@
 | YPosition | Decimal | N/A | Determines the Y position for the PP counter |
 | Color | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the color for the PP counter in HSV |
 | Decimals | Integer | ≥0 | How many decimal points PP texts should have |
-| Align | String | See below | Determines alingment for the PP counter. (Example: "CentreLeft") |
+| Align | String | [See below](#alignment-values) | Determines alingment for the PP counter. (Example: "CentreLeft") |
 | ShowInResults | Boolean | true/false | Determines if the PP counter will be shown on the results screen |
 | ShowPPComponents | Boolean | true/false | Show Tap,Aim,Flashlight and Acc PP |
 
@@ -285,8 +285,8 @@
 | Color | List of HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the colors for the Hit counter in HSV. Each counter uses subsequent color from the list. |
 | Spacing | Decimal | ≥0 | Spacing of counters |
 | FontScale | Decimal | ≥0 | Self explanatory |
-| Align | String | See below | Determines alingment for the Hit Counter. (Example: "CentreLeft") |
-| ValueAlign | String | See below | Determines alingment for numbers. (Example: "CentreLeft") |
+| Align | String | [See below](#alignment-values) | Determines alingment for the Hit Counter. (Example: "CentreLeft") |
+| ValueAlign | String | [See below](#alignment-values) | Determines alingment for numbers. (Example: "CentreLeft") |
 | Vertical | Boolean | true/false | Should subsequent values be shown downwards |
 | Show300 | Boolean | true/false | Should perfect hits be counted |
 
@@ -299,7 +299,7 @@
 | Opacity | Decimal | 0-1 | Opacity for the Strain Graph |
 | XPosition | Decimal | N/A | Determines the X position for the Strain Graph |
 | YPosition | Decimal | N/A | Determines the Y position for the Strain Graph |
-| Align | String | [See below](#Alignment_values) | Determines alingment for the Strain Graph. (Example: "CentreLeft") |
+| Align | String | [See below](#alignment-values) | Determines alingment for the Strain Graph. (Example: "CentreLeft") |
 | Width | Decimal | N/A | Determines the width for the Strain Graph. Bigger value means more detailed graph |
 | Height | Decimal | N/A | Determines the height for the Strain Graph |
 | BgColor | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the background color for the Strain Graph |
