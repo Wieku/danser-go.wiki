@@ -299,7 +299,7 @@
 | Opacity | Decimal | 0-1 | Opacity for the Strain Graph |
 | XPosition | Decimal | N/A | Determines the X position for the Strain Graph |
 | YPosition | Decimal | N/A | Determines the Y position for the Strain Graph |
-| Align | String | [See below](## Alignment_values) | Determines alingment for the Strain Graph. (Example: "CentreLeft") |
+| Align | String | [See below](#Alignment_values) | Determines alingment for the Strain Graph. (Example: "CentreLeft") |
 | Width | Decimal | N/A | Determines the width for the Strain Graph. Bigger value means more detailed graph |
 | Height | Decimal | N/A | Determines the height for the Strain Graph |
 | BgColor | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the background color for the Strain Graph |
