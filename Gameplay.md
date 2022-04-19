@@ -1,29 +1,57 @@
-# Default values:
+# Default values
 ```json
 "Gameplay": {
 	"HitErrorMeter": {
 		"Show": true,
 		"Scale": 1,
 		"Opacity": 1,
+		"XOffset": 0,
+		"YOffset": 0,
+		"PointFadeOutTime": 10,
+		"ShowPositionalMisses": true,
+		"PositionalMissScale": 1.5,
 		"ShowUnstableRate": true,
-		"UnstableRateScale": 1
+		"UnstableRateDecimals": 0,
+		"UnstableRateScale": 1,
+		"ScaleWithSpeed": false
+	},
+	"AimErrorMeter": {
+		"Show": false,
+		"Scale": 1,
+		"Opacity": 1,
+		"XPosition": 1350,
+		"YPosition": 650,
+		"PointFadeOutTime": 10,
+		"DotScale": 1,
+		"Align": "Right",
+		"ShowUnstableRate": false,
+		"UnstableRateScale": 1,
+		"UnstableRateDecimals": 0,
+		"CapPositionalMisses": true,
+		"AngleNormalized": false
 	},
 	"Score": {
 		"Show": true,
 		"Scale": 1,
 		"Opacity": 1,
+		"XOffset": 0,
+		"YOffset": 0,
 		"ProgressBar": "Pie",
 		"ShowGradeAlways": false
 	},
 	"HpBar": {
 		"Show": true,
 		"Scale": 1,
-		"Opacity": 1
+		"Opacity": 1,
+		"XOffset": 0,
+		"YOffset": 0
 	},
 	"ComboCounter": {
 		"Show": true,
 		"Scale": 1,
-		"Opacity": 1
+		"Opacity": 1,
+		"XOffset": 0,
+		"YOffset": 0
 	},
 	"PPCounter": {
 		"Show": true,
@@ -31,26 +59,83 @@
 		"Opacity": 1,
 		"XPosition": 5,
 		"YPosition": 150,
+		"Color": {
+			"Hue": 0,
+			"Saturation": 0,
+			"Value": 1
+		},
+		"Decimals": 0,
 		"Align": "CentreLeft",
-		"ShowInResults": true
+		"ShowInResults": true,
+		"ShowPPComponents": false
+	},
+	"HitCounter": {
+		"Show": true,
+		"Scale": 1,
+		"Opacity": 1,
+		"XPosition": 5,
+		"YPosition": 190,
+		"Color": [
+			{
+				"Hue": 0,
+				"Saturation": 0,
+				"Value": 1
+			}
+		],
+		"Spacing": 48,
+		"FontScale": 1,
+		"Align": "Left",
+		"ValueAlign": "Left",
+		"Vertical": false,
+		"Show300": false
+	},
+	"StrainGraph": {
+		"Show": true,
+		"Opacity": 1,
+		"XPosition": 5,
+		"YPosition": 310,
+		"Align": "BottomLeft",
+		"Width": 130,
+		"Height": 70,
+		"BgColor": {
+			"Hue": 0,
+			"Saturation": 0,
+			"Value": 0.2
+		},
+		"FgColor": {
+			"Hue": 297,
+			"Saturation": 0.4,
+			"Value": 0.92
+		}
 	},
 	"KeyOverlay": {
 		"Show": true,
 		"Scale": 1,
-		"Opacity": 1
+		"Opacity": 1,
+		"XOffset": 0,
+		"YOffset": 0
 	},
 	"ScoreBoard": {
 		"Show": true,
 		"Scale": 1,
 		"Opacity": 1,
-		"HideOthers": false
+		"XOffset": 0,
+		"YOffset": 0,
+		"ModsOnly": false,
+		"AlignRight": false,
+		"HideOthers": false,
+		"ShowAvatars": false,
+		"ExplosionScale": 1
 	},
 	"Mods": {
 		"Show": true,
 		"Scale": 1,
 		"Opacity": 1,
+		"XOffset": 0,
+		"YOffset": 0,
 		"HideInReplays": false,
-		"FoldInReplays": false
+		"FoldInReplays": false,
+		"AdditionalSpacing": 0
 	},
 	"Boundaries": {
 		"Enabled": true,
@@ -71,75 +156,169 @@
 	},
 	"ShowResultsScreen": true,
 	"ResultsScreenTime": 5,
+	"ResultsUseLocalTimeZone": false,
 	"ShowWarningArrows": true,
-	"FlashlightDim": 1
+	"ShowHitLighting": false,
+	"FlashlightDim": 1,
+	"PlayUsername": "Guest",
+	"UseLazerPP": false
 }
 ```
 
 # Options
 
-### HitErrorMeter:
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the hit error meter. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the hit error meter. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the hit error meter. <br><br>
-**ShowUnstableRate (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the unstable rate. <br><br>
-**UnstableRateScale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the unstable rate. <br><br>
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| HitErrorMeter | Custom | N/A | See below |
+| AimErrorMeter | Custom | N/A | See below |
+| Score | Custom | N/A | See below |
+| HpBar | Custom | N/A | See below |
+| ComboCounter | Custom | N/A | See below |
+| PPCounter | Custom | N/A | See below |
+| HitCounter | Custom | N/A | See below |
+| StrainGraph | Custom | N/A | See below |
+| KeyOverlay | Custom | N/A | See below |
+| ScoreBoard | Custom | N/A | See below |
+| Mods | Custom | N/A | See below |
+| Boundaries | Custom | N/A | See below |
+| ShowResultsScreen | Boolean | true/false | Shows the results screen after the play if set to true |
+| ResultsScreenTime | Integer | N/A | The amount of time to show the results screen |
+| ResultsUseLocalTimeZone | Boolean | true/false | Whether results screen should show UTC or user's local time |
+| ShowWarningArrows | Boolean | true/false | Shows warning arrows before the next drain section to signal the resume of gameplay if set to true |
+| ShowHitLighting | Boolean | true/false | Shows hit circle colored glow under the hit result |
+| FlashlightDim | Decimal | 0-1 | The percentage of dim for the dim area when playing with the flashlight mod |
+| PlayUsername | String | N/A | Username for `-play` mode |
+| UseLazerPP | Boolean | true/false | Whether experimental lazer changes should be used. Not guaranteed to be up to date (pull requests are listed during launch) |
 
-### Score:
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the score. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the score. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the score. <br><br>
-**ProgressBar (Text):** <br>   Determines how the progress bar looks. (Bar/Pie) <br><br>
-**ShowGradeAlways (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides grade in top right corner. <br><br>
+## HitErrorMeter
 
-### HpBar:
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the HP Bar. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the HP Bar. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the HP Bar. <br><br>
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the hit error meter |
+| Scale | Decimal | 0-1 | Scale multiplier for the hit error meter |
+| Opacity | Decimal | 0-1 | Opacity for the hit error meter |
+| XOffset | Decimal | N/A | X offset of hit error meter |
+| YOffset | Decimal | N/A | Y offset of hit error meter |
+| PointFadeOutTime | Decimal | N/A | Time in seconds before error disappears |
+| ShowPositionalMisses | Boolean | true/false | Shows/Hides positional misses (disabled for Relax mod) |
+| PositionalMissScale | Decimal | N/A | How much taller positional miss should be compared to normal errors |
+| ShowUnstableRate | Boolean | true/false | Shows/Hides the unstable rate |
+| UnstableRateDecimals | Integer | ≥0 | How many decimal points UR text should have |
+| UnstableRateScale | Decimal | 0-1 | Scale multiplier for the unstable rate |
+| ScaleWithSpeed | Boolean | true/false | Whether width of hit error bar should depend on speed modifiers |
 
-### ComboCounter:
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the combo. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the combo. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the combo. <br><br>
+## AimErrorMeter
 
-### PPCounter:
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the PP Counter. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the PP Counter. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the PP Counter. <br><br>
-**XPosition (Type: Integer):** <br>   Determines the X position for the PP counter. <br><br>
-**YPosition (Type: Integer):** <br>   Determines the Y position for the PP counter. <br><br>
-**Align (Text):** <br> ``Determines alingment for the PP counter. (Example: "CentreLeft") <br><br>
-**ShowInResults (Type: Boolean, Range: `true`/`false`):** <br>   Determines if the PP counter will be shown on the results screen. <br><br>
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the aim error meter |
+| Scale | Decimal | 0-1 | Scale multiplier for the aim error meter |
+| Opacity | Decimal | 0-1 | Opacity for the aim error meter |
+| XPosition | Decimal | N/A | X position of aim error meter |
+| YPosition | Decimal | N/A | Y position of aim error meter |
+| PointFadeOutTime | Decimal | N/A | Time in seconds before error disappears |
+| DotScale | Decimal | N/A | Scale of error crosses |
+| Align | String | N/A | Origin of aim error meter |
+| ShowUnstableRate | Boolean | true/false | Shows/Hides the unstable rate |
+| UnstableRateScale | Decimal | 0-1 | Scale multiplier for the unstable rate |
+| UnstableRateDecimals | Integer | ≥0 | How many decimal points UR text should have |
+| CapPositionalMisses | Boolean | true/false | Positional misses are capped at 1.2x of meter's radius |
+| AngleNormalized | Boolean | true/false | Error is relative to positions of hitobjects |
 
-### KeyOverlay
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the key overlay. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the key overlay. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the key overlay. <br><br>
 
-### ScoreBoard
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the scoreboard. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the scoreboard. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the scoreboard. <br><br>
-**HideOthers (Type: Boolean, Range: `true`/`false`):** <br>   Show only the player in the scoreboard. <br><br>
+## Score
 
-### Mods
-**Show (Type: Boolean, Range: `true`/`false`):** <br>   Shows/Hides the mods. <br><br>
-**Scale (Type: Decimal, Range: `0`..`1`):** <br>   Scale multiplier for the mods. <br><br>
-**Opacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the mods. <br><br>
-**HideInReplays (Type: Boolean, Range: `true`/`false`):** <br>   Shows mods at the beginning and hides them at the start of drain time in replays. <br><br>
-**FoldInReplays (Type: Boolean, Range: `true`/`false`):** <br>   Mod icons are closer to each other like in play mode. <br><br>
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the score |
+| Scale | Decimal | 0-1 | Scale multiplier for the score |
+| Opacity | Decimal | 0-1 | Opacity for the score |
+| XOffset | Decimal | N/A | X offset of score meter |
+| YOffset | Decimal | N/A | Y offset of score meter |
+| ProgressBar | String | N/A | Determines how the progress bar looks. (Bar/Pie) |
+| ShowGradeAlways | Boolean | true/false | Shows/Hides grade in top right corner |
 
-### Boundaries
-**Enabled (Type: Boolean, Range: `true`/`false`):** <br>   Enables/Disables the boundaries. <br><br>
-**BorderThickness (Type: Integer):** <br>   Thickness of the boundaries. <br><br>
-**BorderFill (Type: Integer):** <br>   Determines the filling of the boundaries. (Max 1) <br><br>
-**BorderColor (HSV):** <br>   Determines the color for the boundaries in HSV. <br><br>
-**BorderOpacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity for the boundaries. <br><br>
-**BackgroundColor (HSV):** <br>   Determines the color of the inside of the boundaries. <br><br>
-**BackgroundOpacity (Type: Decimal, Range: `0`..`1`):** <br>   Opacity of the inside of the boundaries. <br><br>
+## HpBar
 
-### Other
-**ShowResultsScreen (Type: Boolean, Range: `true`/`false`):** <br>   Shows the results screen after the play if set to `true`. <br><br>
-**ResultsScreenTime (Type: Integer):** <br>   The amount of time to show the results screen. <br><br>
-**ShowWarningArrows (Type: Boolean, Range: `true`/`false`):** <br>   Shows warning arrows before the next drain section to signal the resume of gameplay if set to `true`. <br><br>
-**FlashlightDim (Type: Decimal, Range: `0`..`1`):** <br>   The percentage of dim for the dim area when playing with the flashlight mod. <br><br>
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the HP Bar |
+| Scale | Decimal | 0-1 | Scale multiplier for the HP Bar |
+| Opacity | Decimal | 0-1 | Opacity for the HP Bar |
+| XOffset | Decimal | N/A | X offset of the HP Bar |
+| YOffset | Decimal | N/A | Y offset of the HP Bar |
+
+## ComboCounter
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the combo |
+| Scale | Decimal | 0-1 | Scale multiplier for the combo |
+| Opacity | Decimal | 0-1 | Opacity for the combo |
+| XOffset | Decimal | N/A | X offset of the combo counter. Changing this value will disable sliding out on breaks |
+| YOffset | Decimal | N/A | Y offset of the combo counter |
+
+## PPCounter
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the PP Counter |
+| Scale | Decimal | 0-1 | Scale multiplier for the PP Counter |
+| Opacity | Decimal | 0-1 | Opacity for the PP Counter |
+| XPosition | Integer | N/A | Determines the X position for the PP counter |
+| YPosition | Integer | N/A | Determines the Y position for the PP counter |
+| Color | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the color for the PP counter in HSV |
+| Decimals | Integer | ≥0 | How many decimal points PP texts should have |
+| Align | String | N/A | Determines alingment for the PP counter. (Example: "CentreLeft") |
+| ShowInResults | Boolean | true/false | Determines if the PP counter will be shown on the results screen |
+| ShowPPComponents | Boolean | true/false | Show Tap,Aim,Flashlight and Acc PP |
+
+## KeyOverlay
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the key overlay |
+| Scale | Decimal | 0-1 | Scale multiplier for the key overlay |
+| Opacity | Decimal | 0-1 | Opacity for the key overlay |
+| XOffset | Decimal | N/A | X offset of the key overlay |
+| YOffset | Decimal | N/A | Y offset of the key overlay |
+
+## ScoreBoard
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the scoreboard |
+| Scale | Decimal | 0-1 | Scale multiplier for the scoreboard |
+| Opacity | Decimal | 0-1 | Opacity for the scoreboard |
+| XOffset | Decimal | N/A | X offset of the scoreboard |
+| YOffset | Decimal | N/A | Y offset of the scoreboard |
+| ModsOnly | Boolean | true/false | Mod leaderboards. For NM plays it will show only NM scores |
+| AlignRight | Boolean | true/false | Should scoreboard look like 2nd multiplayer team |
+| HideOthers | Boolean | true/false | Show only the player be shown in the scoreboard |
+| ShowAvatars | Boolean | true/false | Show player avatars. May be bandwith intensive |
+| ExplosionScale | Decimal | N/A | Scale of the explosions during overtakes |
+
+## Mods
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the mods |
+| Scale | Decimal | 0-1 | Scale multiplier for the mods |
+| Opacity | Decimal | 0-1 | Opacity for the mods |
+| XOffset | Decimal | N/A | X offset of the mod display |
+| YOffset | Decimal | N/A | Y offset of the mod display |
+| HideInReplays | Boolean | true/false | Shows mods at the beginning and hides them at the start of drain time in replays |
+| FoldInReplays | Boolean | true/false | Mod icons are closer to each other like in play mode |
+| AdditionalSpacing | Decimal | N/A | Additional X spacing between mod icons |
+
+## Boundaries
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Enabled | Boolean | true/false | Enables/Disables the boundaries |
+| BorderThickness | Decimal | N/A | Thickness of the boundaries |
+| BorderFill | Decimal | N/A | Determines the filling of the boundaries. (Max 1) |
+| BorderColor | HSV | N/A | Determines the color for the boundaries in HSV |
+| BorderOpacity | Decimal | 0-1 | Opacity for the boundaries |
+| BackgroundColor | HSV | N/A | Determines the color of the inside of the boundaries |
+| BackgroundOpacity | Decimal | 0-1 | Opacity of the inside of the boundaries. |
