@@ -265,8 +265,8 @@
 | Show | Boolean | true/false | Shows/Hides the PP Counter |
 | Scale | Decimal | 0-1 | Scale multiplier for the PP Counter |
 | Opacity | Decimal | 0-1 | Opacity for the PP Counter |
-| XPosition | Integer | N/A | Determines the X position for the PP counter |
-| YPosition | Integer | N/A | Determines the Y position for the PP counter |
+| XPosition | Decimal | N/A | Determines the X position for the PP counter |
+| YPosition | Decimal | N/A | Determines the Y position for the PP counter |
 | Color | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the color for the PP counter in HSV |
 | Decimals | Integer | ≥0 | How many decimal points PP texts should have |
 | Align | String | N/A | Determines alingment for the PP counter. (Example: "CentreLeft") |
@@ -280,8 +280,8 @@
 | Show | Boolean | true/false | Shows/Hides the Hit Counter |
 | Scale | Decimal | 0-1 | Scale multiplier for the Hit Counter |
 | Opacity | Decimal | 0-1 | Opacity for the Hit Counter |
-| XPosition | Integer | N/A | Determines the X position for the Hit Counter |
-| YPosition | Integer | N/A | Determines the Y position for the Hit Counter |
+| XPosition | Decimal | N/A | Determines the X position for the Hit Counter |
+| YPosition | Decimal | N/A | Determines the Y position for the Hit Counter |
 | Color | List of HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the colors for the Hit counter in HSV. Each counter uses subsequent color from the list. |
 | Spacing | Decimal | ≥0 | Spacing of counters |
 | FontScale | Decimal | ≥0 | Self explanatory |
@@ -289,6 +289,21 @@
 | ValueAlign | String | N/A | Determines alingment for numbers. (Example: "CentreLeft") |
 | Vertical | Boolean | true/false | Should subsequent values be shown downwards |
 | Show300 | Boolean | true/false | Should perfect hits be counted |
+
+## Strain Graph
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the Strain Graph |
+| Scale | Decimal | 0-1 | Scale multiplier for the Strain Graph |
+| Opacity | Decimal | 0-1 | Opacity for the Strain Graph |
+| XPosition | Decimal | N/A | Determines the X position for the Strain Graph |
+| YPosition | Decimal | N/A | Determines the Y position for the Strain Graph |
+| Align | String | N/A | Determines alingment for the Strain Graph. (Example: "CentreLeft") |
+| Width | Decimal | N/A | Determines the width for the Strain Graph. Bigger value means more detailed graph |
+| Height | Decimal | N/A | Determines the height for the Strain Graph |
+| BgColor | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the background color for the Strain Graph |
+| FgColor | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the progress color for the Strain Graph |
 
 ## KeyOverlay
 
