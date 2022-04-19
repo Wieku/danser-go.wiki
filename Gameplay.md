@@ -273,6 +273,23 @@
 | ShowInResults | Boolean | true/false | Determines if the PP counter will be shown on the results screen |
 | ShowPPComponents | Boolean | true/false | Show Tap,Aim,Flashlight and Acc PP |
 
+## HitCounter
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Show | Boolean | true/false | Shows/Hides the Hit Counter |
+| Scale | Decimal | 0-1 | Scale multiplier for the Hit Counter |
+| Opacity | Decimal | 0-1 | Opacity for the Hit Counter |
+| XPosition | Integer | N/A | Determines the X position for the Hit Counter |
+| YPosition | Integer | N/A | Determines the Y position for the Hit Counter |
+| Color | List of HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the colors for the Hit counter in HSV. Each counter uses subsequent color from the list. |
+| Spacing | Decimal | ≥0 | Spacing of counters |
+| FontScale | Decimal | ≥0 | Self explanatory |
+| Align | String | N/A | Determines alingment for the Hit Counter. (Example: "CentreLeft") |
+| ValueAlign | String | N/A | Determines alingment for numbers. (Example: "CentreLeft") |
+| Vertical | Boolean | true/false | Should subsequent values be shown downwards |
+| Show300 | Boolean | true/false | Should perfect hits be counted |
+
 ## KeyOverlay
 
 | Option | Type | Range | Description |
