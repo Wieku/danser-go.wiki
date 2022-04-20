@@ -30,7 +30,7 @@ Put desired .osr files in `replays` folder and run the app with additional `-kno
 | MaxPlayers | Integer | N/A | Maximum number of plays used 
 | RevivePlayersAtEnd | Boolean | true/false | Enables/Disables knocked out players reappearing at the end of the map
 | LiveSort | Boolean | true/false | Enables/Disables players being sorted while the map is playing
-| SortBy | String | Score/Accuracy | What to sort plays by
+| SortBy | String | Score/Accuracy | Determine what value to sort plays by
 | HideOverlayOnBreaks | Boolean | true/false | Enables/Disables the knockout overlay during breaks
 | MinCursorSize | Integer | N/A | The size of the cursor at the start of the map
 | MaxCursorSize | Integer | N/A | The size of the cursor when all other players are knocked out. The cursor will be between min and max cursorsize depending on how many players are knocked out
