@@ -1,11 +1,4 @@
 Put desired .osr files in `replays` folder and run the app with additional `-knockout` flag
-
-`Knockout.Mode` setting options:
-* `0` - Players get knocked out when they lose a combo to a miss or slider break (similar to Sudden Death mod)
-* `1` - Players get knocked out as in `0` but only when they reached their max combo on the map
-* `2` - Players won't get knocked out, just a replay showcase
-* `3` - `2` but players hit results other than 300's will be shown on the map (colored the same as their name)
-* `4` - Players get knocked out when they lose their accuracy (similar to Perfect mod)
 # Default values
 ```json
 "Knockout": {
@@ -29,7 +22,7 @@ Put desired .osr files in `replays` folder and run the app with additional `-kno
 
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| Mode | Integer | 0-4 | 
+| Mode | Integer | 0-4 | `0` - Players get knocked out when they lose a combo to a miss or slider break (similar to Sudden Death mod)<br>`1` - Players get knocked out as in `0` but only when they reached their max combo on the map<br>`2` - Players won't get knocked out, just a replay showcase<br>`3` - `2` but players hit results other than 300's will be shown on the map (colored the same as their name)<br>`4` - Players get knocked out when they lose their accuracy (similar to Perfect mod)
 | GraceEndTime | Integer | N/A | Players won't get knocked out if they break combo before this value (in seconds)  
 | BubbleMinimumCombo | Integer | N/A | Players won't get knocked out if their current combo is below this value
 | ExcludeMods | String | N/A | Exclude replays with these mods
