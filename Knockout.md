@@ -28,6 +28,7 @@ Put desired .osr files in `replays` folder and run the app with additional `-kno
 # Options
 
 | Option | Type | Range | Description |
+| --- | --- | --- | --- |
 | Mode | Integer | 0-4 | 
 | GraceEndTime | Integer | N/A | Players won't get knocked out if they break combo before this value (in seconds)  
 | BubbleMinimumCombo | Integer | N/A | Players won't get knocked out if their current combo is below this value
