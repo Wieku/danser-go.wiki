@@ -48,7 +48,7 @@
 | TrailStyle | Integer | 1-4 | Changes between different trail styles. Available styles:<br>`1` - Unified color<br>`2` - Distance-based rainbow<br>`3` - Time-based rainbow<br>`4` - Constant gradient |
 | Style23Speed | Decimal | N/A | Determines the speed for styles 2 & 3 |
 | Style4Shift | Decimal | N/A | Determines the shift for style 4. Value of 1 means that hue at the end of the trail will be shifted by 360° |
-| Colors | Custom | N/A | See below |
+| Colors | Custom | N/A | [See below](#Colors) |
 | EnableCustomTagColorOffset | Boolean | true/false | Enables/Disables custom tag color offset |
 | TagColorOffset | Decimal | N/A | Determines the custom tag color offset in (° of H) |
 | EnableTrailGlow | Boolean | true/false | Enables/Disables trail glow |
