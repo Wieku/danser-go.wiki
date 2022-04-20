@@ -101,206 +101,95 @@
 ```
 # Options
 
-### DrawApproachCircles (Type: Boolean, Range: true/false)
-
-  Enables/Disables the rendering of the approach circle
-
-### DrawComboNumbers (Type: Boolean, Range: true/false)
-
-  Enables/Disables the rendering of the combo number
-
-### DrawFollowPoints (Type: Boolean, Range: true/false)
-
-  Enables/Disables the rendering of the follow point
-
-### LoadSpinner (Type: Boolean, Range: true/false)
-
-  Enables/Disables the rendering of the spinner
-
-### ScaleToTheBeat (Type: Boolean, Range: true/false)
-
-  Enables/Disables scaling the hitcircles to the beat.
-
-### StackEnabled (Type: Boolean, Range: true/false)
-
-  Enables/Disables hitcircles stacking. (False causes stacked hitcircles to act like 0 stack leniency on beatmap's settings)
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| DrawApproachCircles | Boolean | true/false | Enables/Disables the rendering of the approach circle |
+| DrawComboNumbers | Boolean | true/false | Enables/Disables the rendering of the combo number |
+| DrawFollowPoints | Boolean | true/false | Enables/Disables the rendering of the follow point |
+| LoadSpinner | Boolean | true/false | Enables/Disables the rendering of the spinner |
+| ScaleToTheBeat | Boolean | true/false | Enables/Disables scaling the hitcircles to the beat |
+| StackEnabled | Boolean | true/false | Enables/Disables hitcircles stacking. (False causes stacked hitcircles to act like 0 stack leniency on beatmap's settings) |
+| Sliders | Custom | N/A | [See below](#sliders) |
+| Colors | Custom | N/A | [See below](#Colors) |
 
 ## Sliders
-
-### ForceSliderBallTexture (Type: Boolean, Range: true/false)
-
-### DrawEndCircles (Type: Boolean, Range: true/false)
-
-  Enables/Disables the rendering of sliderend and reverse slider circle.
-
-### DrawSliderFollowCircle (Type: Boolean, Range: true/false)
-
-  Enables/Disables the rendering of sliderball.
-
-### DrawScorePoints (Type: Boolean, Range: true/false)
-
- Enables/Disables the rendering of the score points. (Mostly used in older skins).
-
-### SliderMerge (Type: Boolean, Range: true/false)
-
-  Enables/Disables the merging of sliders bodies.
-
-### SliderDistortions (Type: Boolean, Range: true/false)
-
-  Enables/Disables sliders distortions (For better representation of certain Aspire maps.)
-
-### BorderWidth (Type: Integer)
-
-  Set the thickness of sliders border.
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| ForceSliderBallTexture | Boolean | true/false | Force the usage of Slider Ball Texture |
+| DrawEndCircles | Boolean | true/false | Enables/Disables the rendering of sliderend and reverse slider circle |
+| DrawSliderFollowCircle | Boolean | true/false | Enables/Disables the rendering of sliderball |
+| DrawScorePoints | Boolean | true/false | Enables/Disables the rendering of the score points. (Mostly used in older skins) |
+| SliderMerge | Boolean | true/false | Enables/Disables the merging of sliders bodies |
+| SliderDistortions | Boolean | true/false | Enables/Disables sliders distortions (For better representation of Aspire maps) |
+| BorderWidth | Integer | N/A | Set the width of sliders border |
+| Quality | Custom | N/A | [See below](#quality) |
+| Snaking | Custom | N/A | [See below](#snaking) |
 
 ## Quality
-
-### CircleLevelOfDetail (Type: Integer)
-
- Set the LOD for hitcircles
-
-### PathLevelOfDetail (Type: Integer)
-
- Set the LOD for sliders path
-
-##
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| CircleLevelOfDetail | Integer | N/A | Set the LOD for hitcircles |
+| PathLevelOfDetail | Integer | N/A | Set the LOD for sliders path |
 
 ## Snaking
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| In | Boolean | true/false | Enables/Disables the snaking in for sliders body. |
+| Out | Boolean | true/false | Enables/Disables the snaking out for sliders body. |
+| OutFadeInstant | Boolean | true/false | Enables/Disables the instant fade for snaking out sliders. |
+| DurationMultiplier | Integer | N/A | Set the duration multiplier for sliders snaking animation (Higher values = longer time for the sliders to complete their snaking animation) |
+| FadeMultiplier | Integer | N/A | Set the duration multiplier for sliders fade in/out animation (Higher values = longer time for the sliders to complete their fade animation) |
 
-### In (Type: Boolean, Range: true/false)
+## Colors
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| MandalaTexturesTrigger | Integer | N/A |Set the number of cursors needed to trigger Mandala mode |
+| MandalaTexturesAlpha | Decimal | N/A | Set the alpha for Mandala textures |
+| UseComboColors | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the color of the custom combo colors |
+| Color | Custom | N/A | [See below](#Color) |
+| UseSkinComboColors | Boolean | true/false | Enables/Disables the usage of skin combo colors |
+| UseBeatmapComboColors | Boolean | true/false | Enables/Disables the usage of the beatmap's combo colors |
+| Sliders | Custom | N/A | [See below](#Sliders-Color) |
 
-  Enables the snaking in for sliders body.
+## Sliders Color
 
-### Out (Type: Boolean, Range: true/false)
-
-  Enables the snaking out for sliders body.
-
-### DurationMultiplier (Type: Integer)
-
-  Set the duration multiplier for sliders snaking animation (Higher values = longer time for the sliders to complete their snaking animation)
-
-### FadeMultiplier (Type: Integer)
-
-  Set the duration multiplier for sliders fade in/out animation (Higher values = longer time for the sliders to complete their fade animation)
-
-##
-
-### MandalaTextureTrigger (Type: Integer)
-
-  Set the number of cursor needed to trigger Mandala mode
-
-### MandalaTexturesAlpha (Type: Integer)
-
-  Set the alpha for Mandala textures
-
-## Colors:
-
-### RainbowSpeed (Type: Integer)
-
-  Determines the speed for the rainbow.
-
-### BaseColor (Type: HSV)
-
-  Determines the starting color for the circle.
-
-### EnableCustomHueOffset (Type: Boolean, Range: true/false)
-
-  Enables/Disables custom hue offset.
-
-### HueOffset (Type: Integer)
-
-  Determines the hue offset.
-
-### FlashToTheBeat (Type: Boolean, Range: true/false)
-
-  Enables/Disables flashing to the beat.
-
-### FlashAmplitude (Type: Integer)
-
-  Determines the amplitude for the flashing to the beat.
-
-## 
-
-### UseComboColors (Type: Boolean, Range: true/false)
-
-  Enables/Disables the usage of custom combo colors.
-
-## ComboColors (Type: HSV)
-
-  Determines the color of the custom combo colors. (Can be stacked to allow for more custom colors. Example:)
-
-```json
-"ComboColors": [
-			{
-				"Hue": 0,
-				"Saturation": 1,
-				"Value": 1
-			}
-			{
-				"Hue": 100,
-				"Saturation": 1,
-				"Value": 1
-			}
-		],
-```
-
-### UseSkinComboColors (Type: Boolean, Range: true/false)
-
-  Enables/Disables the usage of skin combo colors.
-
-### UseBeatmapComboColors (Type: Boolean, Range: true/false)
- 
-  Enables/Disables the usage of the beatmap's combo colors.
-
-## Sliders
-
-### WhiteScorePoints (Type: Boolean, Range: true/false)
-
-### ScorePointColorOffset (Type: Integer)
-
-### SliderBallTint (Type: Boolean, Range: true/false)
-
-  Enables/Disables the tinting of the sliderball
-
-##
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| WhiteScorePoints | Boolean | true/false | Enables/Disables the usage of white score points |
+| ScorePointColorOffset | Integer | N/A | Determines the hue offset for score points in ° |
+| SliderBallTint | Boolean | true/false | Enables/Disables the tinting of the sliderball |
+| Border | Custom | N/A | [See below](#Border)
+| EnableCustomGradientOffset | Boolean | true/false | Enables/Disables the usage of custom gradient offset |
+| CustomGradientOffset | Integer | N/A | Determines the gradient offset |
+| Body | Custom | N/A | [See below](#Body)
+| InnerOffset | Decimal | 0-1 | Determines the offset for the inner part of the sliders body |
+| OuterOffset | Decimal | 0-1 | Determines the offset for the outer part of the sliders body |
+| InnerAlpha | Decimal | 0-1 | Determines the alpha for the inner part of the sliders body |
+| OuterAlpha | Decimal | 0-1 | Determines the alpha for the outer part of the sliders body |
 
 ## Border
 
-### UseHitCircleColor (Type: Boolean, Range: true/false)
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| UseHitCircleColor | Boolean | true/false | Enables/Disables the usage of hitcircles color for the sliders border |
+| Colors | Custom | N/A | [See below](#Colors) |
 
-  Enables/Disables the usage of hitcircles color for the slider border.
+## Body
 
-## Colors: Refer [here](https://github.com/Wieku/danser-go/wiki/Objects#colors)
-
-### EnableCustomGradientOffset (Type: Boolean, Range: true/false)
-
-  Enables/Disables custom gradient offset.
-
-### CustomGradientOffset (Type: Integer)
-
-  Determines the gradient offset.
-
-## Body:
-
-### UseHitCircleColor (Type: Boolean, Range: true/false)
-
-  Enables/Disables the usage of hitcircles color for the sliders border.
-
-## Colors: Refer [here](https://github.com/Wieku/danser-go/wiki/Objects#colors)
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| UseHitCircleColor | Boolean | true/false | Enables/Disables the usage of hitcircles color for the sliders body |
+| Colors | Custom | N/A | [See below](#Colors) |
 
 
-### InnerOffset (Type: Decimal)
+## Color
 
-  Determines the offset for the inner part of the sliders body.
-
-### OuterOffset (Type: Decimal)
-
-  Determines the offset for the outer part of the sliders body.
-
-### InnerAlpha (Type: Decimal)
-
-  Determines the alpha for the inner part of the sliders body.
-
-### OuterAlpha (Type: Decimal)
-
-  Determines the alpha for the outer part of the sliders body.
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| EnableRainbow | Boolean | true/false | Enables/Disables rainbow for the cursor |
+| RainbowSpeed | Decimal | N/A | Determines the speed for the rainbow (°/s of H) |
+| BaseColor | HSV | H: 0-360<br>S: 0-1<br>V: 0-1 | Determines the starting color for the cursor |
+| EnableCustomHueOffset | Boolean | true/false | Enables/Disables custom hue offset for mirrored cursors |
+| HueOffset | Decimal | N/A | Determines the hue offset for mirrored cursors in ° |
+| FlashToTheBeat | Boolean | true/false | Enables/Disables flashing to the beat |
+| FlashAmplitude | Decimal | N/A | Determines the amplitude for the flashing to the beat (° of H) |
