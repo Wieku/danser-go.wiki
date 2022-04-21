@@ -118,8 +118,8 @@ Uses a bezier curve to determine the movement of the cursor.
 
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| Aggressiveness | Integer| N/A | Determines how aggressive the mover should be |
-| SliderAggressiveness | Integer | N/A | Determines how aggressive the mover should be on sliders |
+| Aggressiveness | Decimal | N/A | Determines how aggressive the mover should be |
+| SliderAggressiveness | Decimal | N/A | Determines how aggressive the mover should be on sliders |
 
 ## Flower
 
@@ -128,14 +128,14 @@ Uses a bezier curve to determine the movement of the cursor.
 | AngleOffset | Decimal | 0-360 | Determine the angle offset |
 | DistanceMult | Decimal | N/A | Determine the distance multiplier between 2 objects |
 | StreamAngleOffset | Decimal | 0-360 | Determine the angle offset on streams |
-| LongJump | Decimal | N/A | Determines the width of the movement |
+| LongJump | Integer | N/A | Determines the width of the movement |
 | LongJumpMult | Decimal | N/A | Determines the "flowiness" of the mover (0 for linear movement)
 | LongJumpOnEqualPos | Boolean | true/false | Enables/Disables movement if the circles are in the same place
 
 ## HalfCircle
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| RadiusMultiplier | Decimal(?) | N/A | Description unavailable
+| RadiusMultiplier | Decimal | N/A | Description unavailable
 | StreamTrigger | Integer | N/A | Description unavailable
 
 ## Spline
@@ -154,10 +154,10 @@ Uses a bezier curve to determine the movement of the cursor.
 | SkipStackAngles | Boolean | true/false | Enables/Disables whether stacked notes affect the calculations of control point angles
 | StreamRestrict | Boolean | true/false | Enables/Disables the use of StreamMult
 | DurationMult | Decimal | N/A | When duration between two notes is above DurationTrigger, DistanceMult(Out) is multiplied by `DurationMult * (duration/DurationTrigger)`
-| DurationTrigger | Integer | N/A | see above
-| StreamMult | Integer | N/A | Distance multiplier used on streams instead of DistanceMult/DistanceMult
-| RestrictAngle | Integer | N/A | Determines the minimum angle for the control point(s) if the cursor is within the angle defined by RestrictArea
-| RestrictArea | Integer | N/A | see above
+| DurationTrigger | Decimal | N/A | see above
+| StreamMult | Decimal | N/A | Distance multiplier used on streams instead of DistanceMult/DistanceMult
+| RestrictAngle | Decimal | N/A | Determines the minimum angle for the control point(s) if the cursor is within the angle defined by RestrictArea
+| RestrictArea | Decimal | N/A | see above
 | RestrictInvert | Boolean | true/false | Enables/Disables restriction being applied on the opposite "side"
 | DistanceMult | Decimal | N/A | Multiplier used on distance for control points on restricted angles
 | DistanceMultOut | Decimal | N/A | Multiplier used on distance for control points on unrestricted angles 
@@ -171,15 +171,15 @@ Uses a bezier curve to determine the movement of the cursor.
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | WaitForPreempt | Boolean | true/false | Enables/Disables ReactionTime
-| ReactionTime | Integer | N/A | How long to wait until moving in milliseconds. Teleports if the circle must be hit under this value
+| ReactionTime | Decimal | N/A | How long to wait until moving in milliseconds. Teleports if the circle must be hit under this value
 | ChoppyLongObjects | Boolean | true/false | Enables/Disables 60hz movement on sliders. Similar movement to osu! stable as replays are saved in 60hz
 
 ## Pippi
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| RotationSpeed | Integer | N/A | Determines the speed that the mover rotates
+| RotationSpeed | Decimal | N/A | Determines the speed that the mover rotates
 | RadiusMultiplier | Decimal | N/A | Determines the width of rotation
-| SpinnerRadius | Integer | N/A | Determines the radius of spinners
+| SpinnerRadius | Decimal | N/A | Determines the radius of spinners
 
 ## Aggressive
 N/A
