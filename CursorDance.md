@@ -141,7 +141,7 @@ Uses a bezier curve to determine the movement of the cursor.
 ## Spline
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| RotationalForce | Boolean | true/false | Enables/Disables the mover forcing rotation in an anti-clockwise direction. [This is a better description](https://youtu.be/jzxPeW7DfEY)
+| RotationalForce | Boolean | true/false | Enables/Disables the mover forcing rotation in an anti-clockwise direction. [This is a better description](https://youtu.be/4V_8Xtiyfps)
 | StreamHalfCircle | Boolean | true/false | Enables/Disables halfcircle movement during streams
 | StreamWobble | Boolean | true/false | Enables/Disables "wobbling" during streams
 | WobbleScale | Decimal | N/A | Determines the strength of StreamWobble
