@@ -1,21 +1,3 @@
-# Default values:
-```json
-"Skin": {
-	"CurrentSkin": "default",
-	"FallbackSkin": "default",
-	"UseColorsFromSkin": false,
-	"UseBeatmapColors": false,
-	"Cursor": {
-		"UseSkinCursor": false,
-		"Scale": 1,
-		"TrailScale": 1,
-		"ForceLongTrail": false,
-		"LongTrailLength": 2048,
-		"LongTrailDensity": 1
-	}
-}
-```
-
 # Options
 
 | Option | Type | Range | Description |
@@ -35,3 +17,21 @@
 | ForceLongTrail | Boolean | true/false | Forces long trail for any skin cursor (simulates `cursormiddle.png` presence) |
 | LongTrailLength | Integer | N/A | Determines the length for the long trail |
 | LongTrailDensity | Decimal | N/A | Determines the density for the long trail |
+
+# Default values:
+```json
+"Skin": {
+	"CurrentSkin": "default",
+	"FallbackSkin": "default",
+	"UseColorsFromSkin": false,
+	"UseBeatmapColors": false,
+	"Cursor": {
+		"UseSkinCursor": false,
+		"Scale": 1,
+		"TrailScale": 1,
+		"ForceLongTrail": false,
+		"LongTrailLength": 2048,
+		"LongTrailDensity": 1
+	}
+}
+```
