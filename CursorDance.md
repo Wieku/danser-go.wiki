@@ -45,8 +45,8 @@ Uses a bezier curve to determine the movement of the cursor.
 | DistanceMult | Decimal | N/A | Determine the distance multiplier between 2 objects |
 | StreamAngleOffset | Decimal | 0-360 | Determine the angle offset on streams |
 | LongJump | Integer | N/A | Determines the width of the movement |
-| LongJumpMult | Decimal | N/A | Determines the "flowiness" of the mover (0 for linear movement)
-| LongJumpOnEqualPos | Boolean | true/false | Enables/Disables movement if the circles are in the same place
+| LongJumpMult | Decimal | N/A | Determines the "flowiness" of the mover (0 for linear movement) |
+| LongJumpOnEqualPos | Boolean | true/false | Enables/Disables movement if the circles are in the same place |
 
 ## HalfCircle
 | Option | Type | Range | Description |
@@ -57,45 +57,45 @@ Uses a bezier curve to determine the movement of the cursor.
 ## Spline
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| RotationalForce | Boolean | true/false | Enables/Disables the mover forcing rotation in an anti-clockwise direction. [This is a better description](https://youtu.be/4V_8Xtiyfps)
-| StreamHalfCircle | Boolean | true/false | Enables/Disables halfcircle movement during streams
-| StreamWobble | Boolean | true/false | Enables/Disables "wobbling" during streams
-| WobbleScale | Decimal | N/A | Determines the strength of StreamWobble
+| RotationalForce | Boolean | true/false | Enables/Disables the mover forcing rotation in an anti-clockwise direction. [This is a better description](https://youtu.be/4V_8Xtiyfps) |
+| StreamHalfCircle | Boolean | true/false | Enables/Disables halfcircle movement during streams |
+| StreamWobble | Boolean | true/false | Enables/Disables "wobbling" during streams |
+| WobbleScale | Decimal | N/A | Determines the strength of StreamWobble |
 
 
 ## Momentum
 [Check here for a better explanation](https://github.com/Wieku/danser-go/wiki/Momentum)
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| SkipStackAngles | Boolean | true/false | Enables/Disables whether stacked notes affect the calculations of control point angles
-| StreamRestrict | Boolean | true/false | Enables/Disables the use of StreamMult
-| DurationMult | Decimal | N/A | When duration between two notes is above DurationTrigger, DistanceMult(Out) is multiplied by `DurationMult * (duration/DurationTrigger)`
-| DurationTrigger | Decimal | N/A | see above
-| StreamMult | Decimal | N/A | Distance multiplier used on streams instead of DistanceMult/DistanceMult
-| RestrictAngle | Decimal | N/A | Determines the minimum angle for the control point(s) if the cursor is within the angle defined by RestrictArea
-| RestrictArea | Decimal | N/A | see above
-| RestrictInvert | Boolean | true/false | Enables/Disables restriction being applied on the opposite "side"
-| DistanceMult | Decimal | N/A | Multiplier used on distance for control points on restricted angles
-| DistanceMultOut | Decimal | N/A | Multiplier used on distance for control points on unrestricted angles 
+| SkipStackAngles | Boolean | true/false | Enables/Disables whether stacked notes affect the calculations of control point angles |
+| StreamRestrict | Boolean | true/false | Enables/Disables the use of StreamMult |
+| DurationMult | Decimal | N/A | When duration between two notes is above DurationTrigger, DistanceMult(Out) is multiplied by `DurationMult * (duration/DurationTrigger)` |
+| DurationTrigger | Decimal | N/A | see above |
+| StreamMult | Decimal | N/A | Distance multiplier used on streams instead of DistanceMult/DistanceMult |
+| RestrictAngle | Decimal | N/A | Determines the minimum angle for the control point(s) if the cursor is within the angle defined by RestrictArea |
+| RestrictArea | Decimal | N/A | see above |
+| RestrictInvert | Boolean | true/false | Enables/Disables restriction being applied on the opposite "side" |
+| DistanceMult | Decimal | N/A | Multiplier used on distance for control points on restricted angles |
+| DistanceMultOut | Decimal | N/A | Multiplier used on distance for control points on unrestricted angles |
 
 ## ExGon
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| Delay | Integer | N/A | Delay between movements in milliseconds
+| Delay | Integer | >0 | Delay between movements in milliseconds |
 
 ## Linear
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| WaitForPreempt | Boolean | true/false | Enables/Disables ReactionTime
-| ReactionTime | Decimal | N/A | How long to wait until moving in milliseconds. Teleports if the circle must be hit under this value
-| ChoppyLongObjects | Boolean | true/false | Enables/Disables 60hz movement on sliders. Similar movement to osu! stable as replays are saved in 60hz
+| WaitForPreempt | Boolean | true/false | Enables/Disables ReactionTime |
+| ReactionTime | Decimal | N/A | How long to wait until moving in milliseconds. Teleports if the circle must be hit under this value |
+| ChoppyLongObjects | Boolean | true/false | Enables/Disables 60hz movement on sliders. Similar movement to osu! stable as replays are saved in 60hz |
 
 ## Pippi
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| RotationSpeed | Decimal | N/A | Determines the speed that the mover rotates
-| RadiusMultiplier | Decimal | N/A | Determines the width of rotation
-| SpinnerRadius | Decimal | N/A | Determines the radius of spinners
+| RotationSpeed | Decimal | N/A | Determines the speed that the mover rotates |
+| RadiusMultiplier | Decimal | N/A | Determines the width of rotation |
+| SpinnerRadius | Decimal | N/A | Determines the radius of spinners |
 
 ## Aggressive
 N/A
