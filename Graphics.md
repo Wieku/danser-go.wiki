@@ -1,21 +1,3 @@
-# Default values:
-```json
-"Graphics": {
-	"Width": 1920,
-	"Height": 1080,
-	"WindowWidth": 1440,
-	"WindowHeight": 810,
-	"Fullscreen": true,
-	"VSync": false,
-	"FPSCap": 0,
-	"MSAA": 0,
-	"ShowFPS": true,
-	"Experimental": {
-		"UsePersistentBuffers": false
-	}
-}
-```
-
 # Options
 
 | Option | Type | Range | Description |
@@ -35,3 +17,21 @@
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | UsePersistentBuffers | Bool | true/false | Use persistent buffering for sprite batching. Uses more graphics memory but may rise FPS on powerful machines |
+
+# Default values:
+```json
+"Graphics": {
+	"Width": 1920,
+	"Height": 1080,
+	"WindowWidth": 1440,
+	"WindowHeight": 810,
+	"Fullscreen": true,
+	"VSync": false,
+	"FPSCap": 0,
+	"MSAA": 0,
+	"ShowFPS": true,
+	"Experimental": {
+		"UsePersistentBuffers": false
+	}
+}
+```
