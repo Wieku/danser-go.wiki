@@ -2,18 +2,18 @@
 
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
-| HitErrorMeter | Custom | N/A | [See below](#hiterrormeter) |
-| AimErrorMeter | Custom | N/A | [See below](#aimerrormeter) |
-| Score | Custom | N/A | [See below](#score) |
-| HpBar | Custom | N/A | [See below](#hpbar) |
-| ComboCounter | Custom | N/A | [See below](#combocounter) |
-| PPCounter | Custom | N/A | [See below](#ppcounter) |
-| HitCounter | Custom | N/A | [See below](#hitcounter) |
-| StrainGraph | Custom | N/A | [See below](#straingraph) |
-| KeyOverlay | Custom | N/A | [See below](#keyoverlay) |
-| ScoreBoard | Custom | N/A | [See below](#scoreboard) |
-| Mods | Custom | N/A | [See below](#mods) |
-| Boundaries | Custom | N/A | [See below](#boundaries) |
+| HitErrorMeter | HitErrorMeter | N/A | [See below](#hiterrormeter) |
+| AimErrorMeter | AimErrorMeter | N/A | [See below](#aimerrormeter) |
+| Score | Score | N/A | [See below](#score) |
+| HpBar | HpBar | N/A | [See below](#hpbar) |
+| ComboCounter | ComboCounter | N/A | [See below](#combocounter) |
+| PPCounter | PPCounter | N/A | [See below](#ppcounter) |
+| HitCounter | HitCounter | N/A | [See below](#hitcounter) |
+| StrainGraph | StrainGraph | N/A | [See below](#straingraph) |
+| KeyOverlay | KeyOverlay | N/A | [See below](#keyoverlay) |
+| ScoreBoard | ScoreBoard | N/A | [See below](#scoreboard) |
+| Mods | Mods | N/A | [See below](#mods) |
+| Boundaries | Boundaries | N/A | [See below](#boundaries) |
 | ShowResultsScreen | Boolean | true/false | Shows the results screen after the play if set to true |
 | ResultsScreenTime | Integer | N/A | The amount of time to show the results screen |
 | ResultsUseLocalTimeZone | Boolean | true/false | Whether results screen should show UTC or user's local time |
@@ -38,6 +38,7 @@
 | ShowUnstableRate | Boolean | true/false | Shows/Hides the unstable rate |
 | UnstableRateDecimals | Integer | ≥0 | How many decimal points UR text should have |
 | UnstableRateScale | Decimal | 0-1 | Scale multiplier for the unstable rate |
+| StaticUnstableRate | Boolean | true/false | Should UR text change instantly |
 | ScaleWithSpeed | Boolean | true/false | Whether width of hit error bar should depend on speed modifiers |
 
 ## AimErrorMeter
@@ -55,6 +56,7 @@
 | ShowUnstableRate | Boolean | true/false | Shows/Hides the unstable rate |
 | UnstableRateScale | Decimal | 0-1 | Scale multiplier for the unstable rate |
 | UnstableRateDecimals | Integer | ≥0 | How many decimal points UR text should have |
+| StaticUnstableRate | Boolean | true/false | Should UR text change instantly |
 | CapPositionalMisses | Boolean | true/false | Positional misses are capped at 1.2x of meter's radius |
 | AngleNormalized | Boolean | true/false | Error is relative to positions of hitobjects |
 
@@ -70,6 +72,8 @@
 | YOffset | Decimal | N/A | Y offset of score meter |
 | ProgressBar | String | Bar<br>Pie<br>BottomRight<br>Bottom | Determines how the progress bar looks |
 | ShowGradeAlways | Boolean | true/false | Shows/Hides grade in top right corner |
+| StaticScore | Boolean | true/false | Should score change instantly like in McOsu |
+| StaticAccuracy | Boolean | true/false | Should accuracy change instantly like in McOsu |
 
 ## HpBar
 
@@ -90,6 +94,7 @@
 | Opacity | Decimal | 0-1 | Opacity for the combo |
 | XOffset | Decimal | N/A | X offset of the combo counter. Changing this value will disable sliding out on breaks |
 | YOffset | Decimal | N/A | Y offset of the combo counter |
+| Static | Boolean | true/false | Should combo change instantly. Turns off pop animations |
 
 ## PPCounter
 
@@ -105,7 +110,7 @@
 | Align | String | [See below](#alignment-values) | Determines alingment for the PP counter. (Example: "CentreLeft") |
 | ShowInResults | Boolean | true/false | Determines if the PP counter will be shown on the results screen |
 | ShowPPComponents | Boolean | true/false | Show Tap,Aim,Flashlight and Acc PP |
-
+| Static | Boolean | true/false | Should PP change instantly |
 ## HitCounter
 
 | Option | Type | Range | Description |
@@ -122,6 +127,7 @@
 | ValueAlign | String | [See below](#alignment-values) | Determines alingment for numbers. (Example: "CentreLeft") |
 | Vertical | Boolean | true/false | Should subsequent values be shown downwards |
 | Show300 | Boolean | true/false | Should perfect hits be counted |
+| ShowSliderBreaks | Boolean | true/false | Should slider breaks be counted |
 
 ## StrainGraph
 
@@ -216,6 +222,7 @@
 		"ShowUnstableRate": true,
 		"UnstableRateDecimals": 0,
 		"UnstableRateScale": 1,
+		"StaticUnstableRate": false,
 		"ScaleWithSpeed": false
 	},
 	"AimErrorMeter": {
@@ -230,6 +237,7 @@
 		"ShowUnstableRate": false,
 		"UnstableRateScale": 1,
 		"UnstableRateDecimals": 0,
+		"StaticUnstableRate": false,
 		"CapPositionalMisses": true,
 		"AngleNormalized": false
 	},
@@ -240,7 +248,9 @@
 		"XOffset": 0,
 		"YOffset": 0,
 		"ProgressBar": "Pie",
-		"ShowGradeAlways": false
+		"ShowGradeAlways": false,
+		"StaticScore": false,
+		"StaticAccuracy": false
 	},
 	"HpBar": {
 		"Show": true,
@@ -254,7 +264,8 @@
 		"Scale": 1,
 		"Opacity": 1,
 		"XOffset": 0,
-		"YOffset": 0
+		"YOffset": 0,
+		"Static": false
 	},
 	"PPCounter": {
 		"Show": true,
@@ -270,7 +281,8 @@
 		"Decimals": 0,
 		"Align": "CentreLeft",
 		"ShowInResults": true,
-		"ShowPPComponents": false
+		"ShowPPComponents": false,
+		"Static": false
 	},
 	"HitCounter": {
 		"Show": true,
@@ -290,7 +302,8 @@
 		"Align": "Left",
 		"ValueAlign": "Left",
 		"Vertical": false,
-		"Show300": false
+		"Show300": false,
+		"ShowSliderBreaks": false
 	},
 	"StrainGraph": {
 		"Show": true,
