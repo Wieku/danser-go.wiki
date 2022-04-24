@@ -65,7 +65,7 @@
 | ------ | ---- | ----- | ----------- |
 | Enabled | Boolean | true/false | Should triangles be visible |
 | Shadowed | Boolean | true/false | Should triangles have a slight shadow around them |
-| DrawOverBlur | Boolean | true/false | Should triangles be blurred with background |
+| DrawOverBlur | Boolean | true/false | Should triangles not be blurred with background |
 | ParallaxMultiplier | Decimal | ≥0 | Should triangles parallax less or more compared to background |
 | Density | Decimal | ≥0 | How many triangles should be spawned compared to baseline |
 | Scale | Decimal | ≥0 | How big triangles should be compared to baseline |
