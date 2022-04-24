@@ -1,25 +1,3 @@
-# Default values:
-```json
-"Audio": {
-	"GeneralVolume": 0.5,
-	"MusicVolume": 0.5,
-	"SampleVolume": 0.5,
-	"Offset": 0,
-	"HitsoundPositionMultiplier": 1,
-	"IgnoreBeatmapSamples": false,
-	"IgnoreBeatmapSampleVolume": false,
-	"PlayNightcoreSamples": true,
-	"BeatScale": 1.2,
-	"BeatUseTimingPoints": false,
-	"Linux/Unix": {
-		"BassPlaybackBufferLength": 100,
-		"BassDeviceBufferLength": 10,
-		"BassUpdatePeriod": 5,
-		"BassDeviceUpdatePeriod": 10
-	}
-}
-```
-
 # Options
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
@@ -45,3 +23,25 @@ Lower values mean less latency although crackling may occur.
 | BassDeviceBufferLength | Integer | N/A | Length of the audio device buffer |
 | BassUpdatePeriod | Integer | N/A | Number of milliseconds between BASS updates |
 | BassDeviceUpdatePeriod | Integer | N/A | Number of milliseconds between audio device updates |
+
+# Default values:
+```json
+"Audio": {
+	"GeneralVolume": 0.5,
+	"MusicVolume": 0.5,
+	"SampleVolume": 0.5,
+	"Offset": 0,
+	"HitsoundPositionMultiplier": 1,
+	"IgnoreBeatmapSamples": false,
+	"IgnoreBeatmapSampleVolume": false,
+	"PlayNightcoreSamples": true,
+	"BeatScale": 1.2,
+	"BeatUseTimingPoints": false,
+	"Linux/Unix": {
+		"BassPlaybackBufferLength": 100,
+		"BassDeviceBufferLength": 10,
+		"BassUpdatePeriod": 5,
+		"BassDeviceUpdatePeriod": 10
+	}
+}
+```
