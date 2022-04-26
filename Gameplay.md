@@ -14,6 +14,8 @@
 | ScoreBoard | ScoreBoard | N/A | [See below](#scoreboard) |
 | Mods | Mods | N/A | [See below](#mods) |
 | Boundaries | Boundaries | N/A | [See below](#boundaries) |
+| Underlay | Underlay | N/A | Allows to set a texture that's under HUD. Always scaled to screen's height. [See below](#underlay) |
+| HUDFont | String | N/A | Path to custom PP/UR/hit counter `.ttf`/`.otf` font |
 | ShowResultsScreen | Boolean | true/false | Shows the results screen after the play if set to true |
 | ResultsScreenTime | Integer | N/A | The amount of time to show the results screen |
 | ResultsUseLocalTimeZone | Boolean | true/false | Whether results screen should show UTC or user's local time |
@@ -193,6 +195,13 @@
 | BorderOpacity | Decimal | 0-1 | Opacity for the boundaries |
 | BackgroundColor | HSV | N/A | Determines the color of the inside of the boundaries |
 | BackgroundOpacity | Decimal | 0-1 | Opacity of the inside of the boundaries. |
+
+## Underlay
+
+| Option | Type | Range | Description |
+| --- | --- | --- | --- |
+| Path | String | N/A | Self explanatory |
+| AboveHpBar | Bool | true/false | Should underlay be drawn above the health bar (which backgrounds can be obtrusive depending on skin) |
 
 # Alignment values
 
