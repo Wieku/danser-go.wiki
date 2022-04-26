@@ -379,6 +379,11 @@
 		},
 		"BackgroundOpacity": 0.5
 	},
+	"Underlay": {
+		"Path": "",
+		"AboveHpBar": false
+	},
+	"HUDFont": "",
 	"ShowResultsScreen": true,
 	"ResultsScreenTime": 5,
 	"ResultsUseLocalTimeZone": false,
