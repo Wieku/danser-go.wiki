@@ -1,31 +1,31 @@
 Value you put in `Recording.MotionBlur.BlendWeights.AutoWeightsID` corresponds to these easing functions:
-* `0` [Flat](https://www.desmos.com/calculator/0ccohdlyon)
-* `1` [Linear](https://www.desmos.com/calculator/vqvxi2jvdp)
-* `2` [InQuad](https://easings.net/#easeInQuad)
-* `3` [OutQuad](https://easings.net/#easeOutQuad)
-* `4` [InOutQuad](https://easings.net/#easeInOutQuad)
-* `5` [InCubic](https://easings.net/#easeInCubic)
-* `6` [OutCubic](https://easings.net/#easeOutCubic)
-* `7` [InOutCubic](https://easings.net/#easeInOutCubic)
-* `8` [InQuart](https://easings.net/#easeInQuart)
-* `9` [OutQuart](https://easings.net/#easeOutQuart)
-* `10` [InOutQuart](https://easings.net/#easeInOutQuart)
-* `11` [InQuint](https://easings.net/#easeInQuint)
-* `12` [OutQuint](https://easings.net/#easeOutQuint)
-* `13` [InOutQuint](https://easings.net/#easeInOutQuint)
-* `14` [InSine](https://easings.net/#easeInSine)
-* `15` [OutSine](https://easings.net/#easeOutSine)
-* `16` [InOutSine](https://easings.net/#easeInOutSine)
-* `17` [InExpo](https://easings.net/#easeInExpo)
-* `18` [OutExpo](https://easings.net/#easeOutExpo)
-* `19` [InOutExpo](https://easings.net/#easeInOutExpo)
-* `20` [InCirc](https://easings.net/#easeInCirc)
-* `21` [OutCirc](https://easings.net/#easeOutCirc)
-* `22` [InOutCirc](https://easings.net/#easeInOutCirc)
-* `23` [InBack](https://easings.net/#easeInBack)
-* `24` [OutBack](https://easings.net/#easeOutBack)
-* `25` [InOutBack](https://easings.net/#easeInOutBack)
-* `26` [Gauss](https://www.desmos.com/calculator/tpo7jmjf1p)
-* `27` [GaussSymmetric](https://www.desmos.com/calculator/0bmimusmb8)
-* `28` [PyramidSymmetric](https://www.desmos.com/calculator/2nu7fdxyjy)
-* `29` [SemiCircle](https://www.desmos.com/calculator/otcvvh1jrk)
+* `0` [Flat](https://www.desmos.com/calculator/0ccohdlyon) <p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/L5I8RgqkuY4/0.jpg)](https://youtu.be/YL5I8RgqkuY4)</p>
+* `1` [Linear](https://www.desmos.com/calculator/vqvxi2jvdp) <p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OuW_xkD-3kY/0.jpg)](https://youtu.be/OuW_xkD-3kY) </p>
+* `2` [InQuad](https://easings.net/#easeInQuad)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/8PNn7Hiu330/0.jpg)](https://youtu.be/8PNn7Hiu330)</p> 
+* `3` [OutQuad](https://easings.net/#easeOutQuad)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/XRDZEho3Bho/0.jpg)](https://youtu.be/XRDZEho3Bho) </p>
+* `4` [InOutQuad](https://easings.net/#easeInOutQuad)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/tO4YU20vFNM/0.jpg)](https://youtu.be/tO4YU20vFNM) </p>
+* `5` [InCubic](https://easings.net/#easeInCubic)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/i9Xdl6VVrkw/0.jpg)](https://youtu.be/i9Xdl6VVrkw) </p>
+* `6` [OutCubic](https://easings.net/#easeOutCubic)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/53KVlpd3n1I/0.jpg)](https://youtu.be/53KVlpd3n1I) </p>
+* `7` [InOutCubic](https://easings.net/#easeInOutCubic)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/GwlOstYwSl4/0.jpg)](https://youtu.be/GwlOstYwSl4) </p>
+* `8` [InQuart](https://easings.net/#easeInQuart)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/YkFNABBX0EU/0.jpg)](https://youtu.be/YkFNABBX0EU) </p>
+* `9` [OutQuart](https://easings.net/#easeOutQuart)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OYbAUKtzPvw/0.jpg)](https://youtu.be/OYbAUKtzPvw) </p>
+* `10` [InOutQuart](https://easings.net/#easeInOutQuart)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/JXjVFUS59Dw/0.jpg)](https://youtu.be/JXjVFUS59Dw) </p>
+* `11` [InQuint](https://easings.net/#easeInQuint)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/NOmXsdq7NJ4/0.jpg)](https://youtu.be/NOmXsdq7NJ4) </p>
+* `12` [OutQuint](https://easings.net/#easeOutQuint)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/4CJq9o0hGI4/0.jpg)](https://youtu.be/4CJq9o0hGI4) </p>
+* `13` [InOutQuint](https://easings.net/#easeInOutQuint)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/lU1IKSu9glA/0.jpg)](https://youtu.be/lU1IKSu9glA) </p>
+* `14` [InSine](https://easings.net/#easeInSine)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/irmW6jwG_pg/0.jpg)](https://youtu.be/irmW6jwG_pg) </p>
+* `15` [OutSine](https://easings.net/#easeOutSine)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/1fBgTgj781I/0.jpg)](https://youtu.be/1fBgTgj781I) </p>
+* `16` [InOutSine](https://easings.net/#easeInOutSine)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/oWAobQqjm5M/0.jpg)](https://youtu.be/oWAobQqjm5M) </p>
+* `17` [InExpo](https://easings.net/#easeInExpo)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wZS6cnrVjyU/0.jpg)](https://youtu.be/wZS6cnrVjyU) </p>
+* `18` [OutExpo](https://easings.net/#easeOutExpo)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/aViYsfy9eEg/0.jpg)](https://youtu.be/aViYsfy9eEg) </p>
+* `19` [InOutExpo](https://easings.net/#easeInOutExpo)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/dJuNt-SRjLg/0.jpg)](https://youtu.be/dJuNt-SRjLg) </p>
+* `20` [InCirc](https://easings.net/#easeInCirc)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QKvaNW6ULZs/0.jpg)](https://youtu.be/QKvaNW6ULZs) </p>
+* `21` [OutCirc](https://easings.net/#easeOutCirc)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hYT-ELiw0zs/0.jpg)](https://youtu.be/hYT-ELiw0zs) </p>
+* `22` [InOutCirc](https://easings.net/#easeInOutCirc)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/hBwthYiAIXs/0.jpg)](https://youtu.be/hBwthYiAIXs)</p> 
+* `23` [InBack](https://easings.net/#easeInBack)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ezjFV2L1O78/0.jpg)](https://youtu.be/ezjFV2L1O78) </p>
+* `24` [OutBack](https://easings.net/#easeOutBack)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9vH_ZDpojb8/0.jpg)](https://youtu.be/9vH_ZDpojb8) </p>
+* `25` [InOutBack](https://easings.net/#easeInOutBack)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/W85DIyHxECY/0.jpg)](https://youtu.be/W85DIyHxECY) </p>
+* `26` [Gauss](https://www.desmos.com/calculator/tpo7jmjf1p)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/T_SnEt_w5hw/0.jpg)](https://youtu.be/T_SnEt_w5hw) </p>
+* `27` [GaussSymmetric](https://www.desmos.com/calculator/0bmimusmb8)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/wopjJJp20R4/0.jpg)](https://youtu.be/wopjJJp20R4) </p>
+* `28` [PyramidSymmetric](https://www.desmos.com/calculator/2nu7fdxyjy)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ODNCK2nF8G0/0.jpg)](https://youtu.be/ODNCK2nF8G0) </p>
+* `29` [SemiCircle](https://www.desmos.com/calculator/otcvvh1jrk)<p align="right">[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/rGGnXrfsTOw/0.jpg)](https://youtu.be/rGGnXrfsTOw) </p>
