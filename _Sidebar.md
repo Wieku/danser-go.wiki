@@ -22,3 +22,4 @@
  * [Knockout](https://github.com/Wieku/danser-go/wiki/Knockout)
  * [Recording](https://github.com/Wieku/danser-go/wiki/Recording)
    * [Recommended encoding settings](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings)
+   * [Auto Weights](https://github.com/Wieku/danser-go/wiki/AutoWeightsID)
