@@ -1,7 +1,7 @@
 Value you put in `Recording.MotionBlur.BlendWeights.AutoWeightsID` corresponds to these easing functions:
 | AutoWeightsID | Name/Math function | Example (YT Video) |
 | --- | --- | --- |
-| 0 | [Flat](https://www.desmos.com/calculator/0ccohdlyon) |  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/L5I8RgqkuY4/sddefault.jpg)](https://youtu.be/YL5I8RgqkuY4)|
+| 0 | [Flat](https://www.desmos.com/calculator/0ccohdlyon) |  [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/L5I8RgqkuY4/sddefault.jpg)](https://youtu.be/L5I8RgqkuY4)|
 | 1 | [Linear](https://www.desmos.com/calculator/vqvxi2jvdp) | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/OuW_xkD-3kY/sddefault.jpg)](https://youtu.be/OuW_xkD-3kY) |
 | 2 | [InQuad](https://easings.net/#easeInQuad) | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/8PNn7Hiu330/sddefault.jpg)](https://youtu.be/8PNn7Hiu330)<|
 | 3 | [OutQuad](https://easings.net/#easeOutQuad) | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/XRDZEho3Bho/sddefault.jpg)](https://youtu.be/XRDZEho3Bho) |
