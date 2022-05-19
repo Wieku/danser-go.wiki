@@ -7,20 +7,20 @@ Generally, GTX 9xx or newer cards will have HEVC support while GTX 6xx or newer 
 ### H264:
 ```
 "Encoder": "h264_nvenc"
-"EncoderOptions": "-rc constqp -qp 18"
+"EncoderOptions": "-rc vbr -b:v 400M -cq 22"
 "Profile": "high"
 "Preset": "p7"
 ```
-Faster presets are not worth using, as they offer next to no performance benefits while significantly decreasing encoding efficiency. Sane values for QP are from 8 to 26, where lower numbers mean higher quality. Profile can be set to `high`, `main` or `baseline`, however there is no point using anything other than `high`.
-
 ### HEVC:
 ```
 "Encoder": "hevc_nvenc"
-"EncoderOptions": "-rc constqp -qp 20"
+"EncoderOptions": "-rc vbr -b:v 400M -cq 24"
 "Profile": "main"
 "Preset": "p7"
 ```
-Faster presets are not worth using, as they offer next to no performance benefits while significantly decreasing encoding efficiency. Sane values for QP are from 10 to 28, where lower numbers mean higher quality.
+Faster presets are not worth using, as they offer next to no performance benefits while significantly decreasing encoding efficiency. Sane values for CQ are from 16 to 30, where lower numbers mean higher quality.
+If you have a 900 series GPU, you need to use the `slow` preset for HEVC.
+Don't change the `-b:v` parameter - 400mbit is the max that can be set and you should increase CQ instead of decreasing the bitrate cap.
 ## Intel
 **Check QuickSync compatibility here:** https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video#Hardware_decoding_and_encoding
 
@@ -41,8 +41,24 @@ Generally, Skylake or newer will have HEVC support while Sandy Bridge or newer w
 "Preset": "slow"
 ```
 Presets `fast` or `medium` are not worth using, as they offer next to no performance benefits while decreasing encoding efficiency. Sane values for `global_quality` are from 5 to 25, where lower numbers mean higher quality.
-### AMD
-*Unfortunately, this section of the wiki is not yet finished.*
+## AMD
+**Check AMF compatibility here:** https://en.wikipedia.org/wiki/Video_Coding_Engine
+### H264
+```
+"Encoder": "h264_amf"
+"EncoderOptions": "-qp_i 16 -qp_p 22 -qp_b 22 -quality quality"
+"Profile": "high"
+"Preset": "0"
+```
+### HEVC
+```
+"Encoder": "hevc_amf"
+"EncoderOptions": "-qp_i 16 -qp_p 22 -quality quality"
+"Profile": "main"
+"Preset": "0"
+```
+QPs are based on x264's default ipratio of 1.4.
+If you have a capable CPU you may be better off with software encoding, as AMD's encoder is lacking compared to NVIDIA's or Intel's.
 # Software encoding
 *It's recommended to only use software encoding if your hardware doesn't support it, or if you have CPU power spare.*
 ### H264 (default):
