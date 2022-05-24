@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | CurrentSkin | String | N/A | Sets the skin used. (Needs a name of the folder with the skin from the folder with the skins) |
 | FallbackSkin | String | N/A | Loads this skin if `CurrentSkin` fails to load, otherwise it loads assets from it if `CurrentSkin` misses them |
-| UseColorsFromSkin | Boolean | true/false | Determines if colors from `skin.ini` should be used |
+| UseColorsFromSkin | Boolean | true/false | Determines if colors from `skin.ini` should be used. Overrides any settings except `InnerAlpha` and `OuterAlpha` |
 | UseBeatmapColors | Boolean | true/false | Determines if colors from Beatmap file should be used |
 
 ## Cursor:
