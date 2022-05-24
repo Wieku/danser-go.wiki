@@ -40,6 +40,9 @@
 | FadeMultiplier | Decimal | 0-1 | How close to slider start time should snake in end. Value of `1` means slider is seen fully just on its start time |
 
 ## Colors
+
+Except for `InnerAlpha` and `OuterAlpha`, this section is ignored if `Skin.UseColorsFromSkin` or `Skin.UseBeatmapColors` are on.
+
 | Option | Type | Range | Description |
 | --- | --- | --- | --- |
 | MandalaTexturesTrigger | Integer | N/A |Set the number of cursors needed to trigger Mandala mode |
