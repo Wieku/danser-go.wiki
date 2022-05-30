@@ -1,3 +1,9 @@
+# Brief
+
+Relations between settings (based on `-tag 4`):
+
+![2022-05-11_16-51-58_CTk23](https://user-images.githubusercontent.com/5307179/171000434-6f5cf913-c01d-47ee-8fe0-e53c60e83293.png)
+
 # Options
 
 | Option | Type | Range | Description |
