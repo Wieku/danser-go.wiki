@@ -16,8 +16,8 @@
 
 | Spinner movers | Example (YT Video) |
 |--|--|
-| heart | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/IEEipEHM62s/sddefault.jpg)](https://youtu.be/IEEipEHM62s) |
-| triangle | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/WWZPMxhU1EA/sddefault.jpg)](https://youtu.be/WWZPMxhU1EA) |
-| square | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zNA9c23nQoM/sddefault.jpg)](https://youtu.be/zNA9c23nQoM) |
+| heart | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/PnGyShTlieA/sddefault.jpg)](https://youtu.be/PnGyShTlieA) |
+| triangle | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SgbCKbj9Mmc/sddefault.jpg)](https://youtu.be/SgbCKbj9Mmc) |
+| square | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/zNe1UAStbzI/sddefault.jpg)](https://youtu.be/zNe1UAStbzI) |
 | cube | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9FISxn7ozVI/sddefault.jpg)](https://youtu.be/9FISxn7ozVI) |
 | circle | [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/K4-GnmGqnDU/sddefault.jpg)](https://youtu.be/K4-GnmGqnDU) |
