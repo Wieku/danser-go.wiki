@@ -42,7 +42,7 @@
 | EncoderOptions | String | N/A | Encoder settings for ffmpeg, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended encoder settings |
 | Profile | String | N/A | Profile for the encoder, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended profiles |
 | PixelFormat | String | N/A | Pixel format for the output video |
-| Filters | String) | N/A | Video filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html#Video-Filters) for available filters |
+| Filters | String | N/A | Video filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html#Video-Filters) for available filters |
 | AudioCodec | String | N/A | Audio codecs for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-codecs.html) for available audio codecs |
 | AudioOptions | String | N/A | Encoder settings for audio, see [this wiki page](https://github.com/Wieku/danser-go/wiki/Recommended-encoding-settings) for recommended encoder settings |
 | AudioFilters | String | N/A | Audio filters for ffmpeg, see [this page of the ffmpeg documentation](https://ffmpeg.org/ffmpeg-filters.html#Audio-Filters) for available filters |
