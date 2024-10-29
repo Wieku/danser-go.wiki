@@ -7,7 +7,7 @@
  * [Knockouts](https://github.com/Wieku/danser-go/wiki/Knockout-Guide)
  * [Movers](https://github.com/Wieku/danser-go/wiki/Movers)
  * [FFmpeg](https://github.com/Wieku/danser-go/wiki/FFmpeg)
- * [API v2 Tutorial](https://github.com/Wieku/danser-go/wiki/API-v2-Tutorial)
+ * [APIv2 Tutorial](https://github.com/Wieku/danser-go/wiki/APIv2-Tutorial)
 
 ## settings.json
  * [General](https://github.com/Wieku/danser-go/wiki/General)
