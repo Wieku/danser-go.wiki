@@ -2,6 +2,8 @@ TODO: write this
 
 ## Stats that can be used:
 
+Of course! Here's the Markdown table with descriptions in English:
+
 | Statistic | Description |
 |------------------|-|
 | `artist`         | Artist of the song |
@@ -21,7 +23,7 @@ TODO: write this
 | `speed`          | Speed modifier |
 | `timeFromStart`  | Time from the start of the beatmap |
 | `timeToEnd`      | Time to the end of the beatmap |
-| `mods`           | List of active mods |
+| `mods`           | List of active mods (array of (Acronym, Name) tuples) |
 | `name`           | Username |
 | `currentHP`      | Current Health Points (HP) |
 | `starsAim`       | Stars for aiming (Aim) |
