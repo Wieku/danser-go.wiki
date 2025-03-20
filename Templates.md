@@ -7,7 +7,7 @@ Of course! Here's the Markdown table with descriptions in English:
 Of course! Here's the Markdown table with descriptions in English:
 
 | Statistic | Type | Description |
-|------------------|-|
+|------------------|--------|-|
 | `artist`         | string | Artist of the song |
 | `title`          | string | Title of the song |
 | `creator`        | string | Creator of the beatmap |
