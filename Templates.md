@@ -2,10 +2,6 @@ TODO: write this
 
 ## Stats that can be used:
 
-Of course! Here's the Markdown table with descriptions in English:
-
-Of course! Here's the Markdown table with descriptions in English:
-
 | Statistic | Type | Description |
 |------------------|--------|-|
 | `artist`         | string | Artist of the song |
