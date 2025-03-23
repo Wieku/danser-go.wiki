@@ -15,7 +15,7 @@
  * [Audio](https://github.com/Wieku/danser-go/wiki/Audio)
  * [Input](https://github.com/Wieku/danser-go/wiki/Input)
  * [Gameplay](https://github.com/Wieku/danser-go/wiki/Gameplay)
-** [Templates](https://github.com/Wieku/danser-go/wiki/Templates)
+   * [Templates](https://github.com/Wieku/danser-go/wiki/Templates)
  * [Skin](https://github.com/Wieku/danser-go/wiki/Skin)
  * [Cursor](https://github.com/Wieku/danser-go/wiki/Cursor)
  * [Objects](https://github.com/Wieku/danser-go/wiki/Objects)
