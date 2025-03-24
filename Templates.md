@@ -54,6 +54,7 @@ Template: `{{"-" | repeat (int (mul .currentHP  50))}}`
 | `timeFromStart`  | int    | Time from the start of the beatmap |
 | `timeToEnd`      | int    | Time to the end of the beatmap |
 | `mods`           | array  | List of active mods (array of (Acronym, Name) tuples) |
+| `modsA`          | string | String of active mod acronyms (like `HDHRDT`) |
 | `name`           | string | Username |
 | `currentHP`      | float  | Current Health (0 - 1 value) |
 | `starsAim`       | float  | Stars for aiming (Aim) |
