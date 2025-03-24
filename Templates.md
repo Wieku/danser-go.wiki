@@ -28,6 +28,10 @@ Template: `SR: {{formatF 3 .cStarsRoll3}}` or `SR: {{.cStarsRoll3 | formatF 3}}`
 
 Template: `Acc: {{formatF0 2 (mul 100 .acc)}}%` or `SR: {{(mul 100 .acc) | formatF0 2}}%`
 
+### HP bar made of hyphen characters (because why not)
+
+Template: `{{"-" | repeat (int (mul .currentHP  50))}}`
+
 ## Stats that can be used:
 
 | Statistic | Type | Description |
