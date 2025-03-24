@@ -12,7 +12,7 @@ To utilize stats described below, prepend the stat name with dot (`.`) encased i
 
 Numerical statistics have an option to roll smoothly to final value, similarly to how current pp or score counters work. To do that, use a `.statRollX` formula where `stat` is your desired stat (like `cStars`) and `X` is a number of decimal points to roll into (like `3`). So resulting stat will look like this: `.cStarsRoll3`.
 
-To start - open the config editor and scroll down to (almost) the end of Gameplay section or search for `statistics`, and click the `+` button. You have an option to control position, text alignment, anchoring (anchor BottomRight and Position -100x-100 means the text will be displayed 100 osu!screen pixels away from the bottom right corner). osu!screen size - 1366x768 at 16:9, no matter the resolution you've set.
+To start - open the config editor and scroll down to (almost) the end of Gameplay section or search for `statistics`, and click the `+` button. You have an option to control size, color, opacity, position, text alignment, anchoring (anchor BottomRight and Position -100x-100 means the text will be displayed 100 osu!screen pixels away from the bottom right corner). osu!screen size - 1366x768 at 16:9, no matter the resolution you've set. It uses the HUD Font.
 
 ### Simple text
 
