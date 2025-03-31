@@ -24,7 +24,7 @@ Template: `{{ .artist }} - {{ .title }} [{{version}}]`
 
 ### Current SR rolled to 3 decimal points
 
-Template: `SR: {{formatF 3 .cStarsRoll3}}` or `SR: {{.cStarsRoll3 | formatF 3}}`
+Template: `SR: {{formatF 3 .cStarsRoll3}}` or `SR: {{.cStarsRoll3 | formatF 3}}` or `SR: {{.cStarsRoll3S}}`
 
 ### Static accuracy up to 2 decimal points with trailing zeros removed
 
