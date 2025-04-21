@@ -1,3 +1,6 @@
+# Disclaimer!
+**In case you are gonna use FFmpeg only for danser, you dont need to do any of the steps to install it, danser already comes with a ffmpeg installation of its own now.**
+
 # Introduction
 To use certain features in danser, which is background video playback and offscreen recording, you need to have ffmpeg and ffprobe CLI tools installed.
 
