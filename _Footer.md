@@ -1,1 +1,0 @@
-pls dont set movers too aggressive ok also wieku pls add a reset option so i can have my defol setting bek
